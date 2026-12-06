@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-ludo"
-version = "0.1.0a1"
+version = "0.1.0a2"
 description = "Ludo with your own board: say your moves, Emkay keeps the board, the rules and can join as a player. With pictures. Made for Emkay, works on any OpenVoiceOS."
 readme = "README.md"
 license = {text = "Apache-2.0"}

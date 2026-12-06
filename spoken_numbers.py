@@ -116,7 +116,8 @@ def words_for(lang):
 def numbers_in(utterance, lang, top=TOP):
     """The numbers said, in order. A word inside a longer number is not heard
     twice ("twenty one" is 21, not 20 and 1)."""
-    said = f" {_normalize(utterance)} "
+    # a number with a case ending stays a number: Basque "22tik 18ra"
+    said = " " + re.sub(r"(\d)([^\d\s]+)", r"\1 \2", f"{_normalize(utterance)} ")
     names = [(str(n), n) for n in range(top + 1)]
     for n, words in words_for(lang).items():
         if n <= top:
