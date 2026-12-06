@@ -1,0 +1,223 @@
+{
+ "lang": "fr",
+ "title": "Petits chevaux",
+ "names": [
+  "petits chevaux",
+  "les petits chevaux",
+  "ludo",
+  "le ludo"
+ ],
+ "colours": {
+  "green": [
+   "vert",
+   "verte",
+   "verts"
+  ],
+  "yellow": [
+   "jaune",
+   "jaunes"
+  ],
+  "blue": [
+   "bleu",
+   "bleue",
+   "bleus"
+  ],
+  "red": [
+   "rouge",
+   "rouges"
+  ]
+ },
+ "me": [
+  "toi",
+  "tu",
+  "emkay"
+ ],
+ "filler": [
+  "est",
+  "suis",
+  "es",
+  "joue",
+  "jouent",
+  "a",
+  "prend",
+  "et",
+  "le",
+  "la",
+  "avec",
+  "couleur",
+  "alors",
+  "d'accord"
+ ],
+ "same_as_last": [
+  "comme la dernière fois",
+  "pareil que la dernière fois",
+  "pareil"
+ ],
+ "out": [
+  "sort",
+  "sortir",
+  "dehors",
+  "entre"
+ ],
+ "home_cmd": [
+  "à la maison",
+  "est renvoyé",
+  "a été renvoyé",
+  "retour à la maison"
+ ],
+ "pass": [
+  "suivant",
+  "je passe",
+  "pas de coup",
+  "je ne peux pas bouger",
+  "pas de six",
+  "joueur suivant",
+  "passe"
+ ],
+ "undo": [
+  "annuler",
+  "reprends",
+  "c'était faux",
+  "mauvais coup"
+ ],
+ "where_q": [
+  "où est",
+  "où sont",
+  "où se trouve"
+ ],
+ "turn_q": [
+  "à qui le tour",
+  "c'est à qui",
+  "qui est le suivant"
+ ],
+ "players_q": [
+  "qui joue quoi",
+  "qui a quelle couleur",
+  "qui joue",
+  "les joueurs"
+ ],
+ "help": [
+  "aide",
+  "comment je dis",
+  "qu'est-ce que je dis"
+ ],
+ "quit": [
+  "arrête de jouer",
+  "quitte le jeu",
+  "je veux arrêter",
+  "mets le jeu en pause",
+  "arrête le jeu"
+ ],
+ "restart": [
+  "recommence",
+  "depuis le début",
+  "nouvelle partie"
+ ],
+ "rules_q": [
+  "montre les règles",
+  "quelles sont les règles",
+  "les règles",
+  "règles"
+ ],
+ "rules_heading": "Règles",
+ "rules_page": [
+  "Jouez sur votre propre plateau avec vos propres dés ; dites chaque coup, et Emkay garde le plateau, les règles et à qui c'est le tour.",
+  "Dites un coup comme couleur, pion et cases : vert 3 cinq en avant. Un six sort un pion : vert 1 sort.",
+  "Un six donne un autre lancer. Si tous les pions sont à la maison, on a trois lancers pour faire un six.",
+  "Une étoile envoie le pion jusqu'à l'étoile suivante - la dernière étoile directement au but.",
+  "Un globe est sûr : si tu y tombes sur une autre couleur, c'est ton pion qui rentre - mais sur ta propre case de départ, c'est le leur.",
+  "Tomber sur un seul pion d'une autre couleur le renvoie à la maison. Tomber sur deux d'une même couleur renvoie le tien.",
+  "Le but doit être atteint exactement ; le reste recule. Le premier avec ses quatre pions au but gagne.",
+  "Emkay peut aussi jouer une couleur : il lance le dé, dit son coup, et vous bougez son pion."
+ ],
+ "say": {
+  "intro": "Bienvenue aux petits chevaux ! Sortez le plateau et le dé.",
+  "welcome_back": "Bon retour.",
+  "bye": "La partie est sauvegardée, avec tout le plateau. Dis joue au ludo pour continuer.",
+  "emkay": "Emkay",
+  "you": "toi",
+  "list": "{items} et {last}",
+  "rules": "Jouez sur votre propre plateau avec vos propres dés et dites-moi chaque coup - je garde le plateau et les règles, et je dis à qui c'est le tour.",
+  "setup_ask": "Qui joue quelle couleur ? Dites par exemple : papa est vert, maman est rouge, et toi tu es bleu. Je ne joue que si j'ai une couleur.",
+  "setup_ask_again": "La dernière fois, c'était {last}. Dites comme la dernière fois, ou qui joue quelle couleur.",
+  "setup_again": "Dites qui joue quelle couleur, par exemple : papa est vert et maman est rouge. Au moins deux couleurs.",
+  "plays": "{name} joue {colour}.",
+  "plays_short": "{name} {colour}",
+  "go": "Lancez le dé et dites vos coups, par exemple vert 3 cinq en avant, ou vert 1 sort.",
+  "turn": "{name}, à toi avec {colour}.",
+  "at_home": "{piece} est à la maison.",
+  "in_goal": "{piece} est au but.",
+  "in_lane": "{piece} monte dans son couloir, à {left} du but.",
+  "on_round": "{piece} a fait {steps} cases, à {left} du but.",
+  "comes_out": "{piece} sort.",
+  "star": "{piece} tombe sur une étoile et saute jusqu'à l'étoile suivante !",
+  "star_goal": "{piece} tombe sur la dernière étoile et saute directement au but !",
+  "goal": "{piece} est au but !",
+  "globe": "{piece} est en sécurité sur un globe.",
+  "knocks": "{piece} renvoie {other} à la maison - désolé, {name} !",
+  "bounced_home": "Aïe - {piece} doit rentrer lui-même.",
+  "six_again": "Un six - {name} relance !",
+  "i_rolled_nothing": "J'ai fait {rolls} - pas de coup.",
+  "i_rolled_out": "J'ai fait {roll} ! Sors {piece}.",
+  "i_rolled_move": "J'ai fait {roll} - avance {piece}.",
+  "emkay_won": "Tous mes pions sont au but - j'ai gagné ! Belle partie, tout le monde.",
+  "winner": "Les quatre au but - {name} a gagné ! Bravo !",
+  "help": "Dis couleur, pion et cases : vert 3 cinq en avant. Vert 1 sort, avec un six. Suivant, si tu ne peux pas bouger. Annuler, si un coup était faux. Rouge 2 à la maison, si un pion a été renvoyé sur le plateau. Demande à qui le tour, ou où est vert 3.",
+  "undone": "Le dernier coup est annulé.",
+  "nothing_to_undo": "Il n'y a rien à annuler.",
+  "say_move": "Dis une couleur, un pion et de combien, par exemple vert 3 cinq en avant.",
+  "not_playing": "{colour} ne joue pas.",
+  "which_piece": "Quel pion {colour} - 1, 2, 3 ou 4 ?",
+  "sent_home": "{piece} est remis à la maison.",
+  "how_far": "De combien avance {piece} - qu'as-tu fait au dé ?",
+  "die_is_six": "Un dé ne va que jusqu'à six.",
+  "needs_six": "{piece} est à la maison - il lui faut un six pour sortir.",
+  "moved": "{piece} avance de {steps}."
+ },
+ "panel": {
+  "turn": "Tour",
+  "home": "maison",
+  "goal": "but",
+  "won": "Gagnant !",
+  "emkay_throws": "Emkay a fait"
+ },
+ "store": {
+  "name": "Petits chevaux",
+  "description": "Les petits chevaux avec votre propre plateau et vos dés : dites chaque coup (\"vert 3 cinq en avant\", \"rouge 1 sort\"), et Emkay garde le plateau, les règles danoises - étoiles, globes, renvois - et à qui c'est le tour, par prénom. Emkay peut aussi jouer une couleur. Le plateau est à l'écran. Dis \"joue au ludo\".",
+  "examples": [
+   "joue au ludo",
+   "papa est vert, maman est rouge et toi tu es bleu",
+   "vert 3 cinq en avant",
+   "rouge 1 sort",
+   "à qui le tour",
+   "où est vert 3",
+   "suivant",
+   "annuler",
+   "montre les règles"
+  ]
+ },
+ "cp": {
+  "title": "Petits chevaux",
+  "game": "La partie",
+  "none": "Aucune partie sauvegardée – dis joue pour en commencer une.",
+  "playing": "La partie est en cours.",
+  "play": "Jouer sur l'appareil",
+  "started": "Elle démarre sur l'appareil.",
+  "reset": "Recommencer",
+  "was_reset": "La partie sauvegardée est supprimée.",
+  "confirm_reset": "Supprimer la partie sauvegardée ?",
+  "stop": "Arrêter la partie",
+  "settings": "Réglages",
+  "pictures": "Afficher les images",
+  "layout": "Orientation de l'écran",
+  "layout_auto": "Comme l'écran est posé",
+  "layout_portrait": "Portrait",
+  "layout_landscape": "Paysage",
+  "players": "Joueurs",
+  "turn": "À qui le tour"
+ },
+ "cp_order": {
+  "label": "Couleurs sur le plateau",
+  "hint": "Dans le sens des aiguilles d'une montre depuis le coin supérieur gauche, comme sur votre plateau."
+ }
+}

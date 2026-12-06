@@ -1,0 +1,133 @@
+{
+ "controlpanel": 1,
+ "id": "ludo",
+ "title": "ludo.title",
+ "group": "everyday",
+ "order": 76,
+ "icon": "controlpanel.svg",
+ "bus": "ovos.ludo.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "ludo.intro"
+  },
+  {
+   "type": "text",
+   "text": "ludo.rules"
+  },
+  {
+   "type": "status",
+   "heading": "ludo.game",
+   "query": "ovos.ludo.status",
+   "refresh": 10,
+   "rows": [
+    {
+     "text": "ludo.none",
+     "when": "!saved"
+    },
+    {
+     "text": "ludo.playing",
+     "when": "playing"
+    },
+    {
+     "label": "ludo.players",
+     "value": "{players}",
+     "when": "saved"
+    },
+    {
+     "label": "ludo.turn",
+     "value": "{turn}",
+     "when": "saved"
+    }
+   ],
+   "actions": [
+    {
+     "label": "ludo.play",
+     "send": "ovos.ludo.start",
+     "done": "ludo.started",
+     "when": "!playing"
+    },
+    {
+     "label": "ludo.reset",
+     "send": "ovos.ludo.reset",
+     "done": "ludo.was_reset",
+     "when": "saved",
+     "confirm": "ludo.confirm_reset"
+    },
+    {
+     "label": "ludo.stop",
+     "send": "ovos.ludo.stop",
+     "when": "playing"
+    }
+   ]
+  },
+  {
+   "type": "form",
+   "heading": "ludo.settings",
+   "save": {
+    "settings": true
+   },
+   "fields": [
+    {
+     "name": "pictures",
+     "label": "ludo.pictures",
+     "type": "checkbox",
+     "default": true
+    },
+    {
+     "name": "layout",
+     "label": "ludo.layout",
+     "type": "select",
+     "default": "auto",
+     "options": [
+      {
+       "value": "auto",
+       "label": "ludo.layout_auto"
+      },
+      {
+       "value": "portrait",
+       "label": "ludo.layout_portrait"
+      },
+      {
+       "value": "landscape",
+       "label": "ludo.layout_landscape"
+      }
+     ]
+    },
+    {
+     "name": "order",
+     "label": "ludo.order",
+     "type": "select",
+     "default": "green yellow blue red",
+     "hint": "ludo.order_hint",
+     "options": [
+      {
+       "value": "green yellow blue red",
+       "label": "ludo.order_0"
+      },
+      {
+       "value": "green yellow red blue",
+       "label": "ludo.order_1"
+      },
+      {
+       "value": "green blue yellow red",
+       "label": "ludo.order_2"
+      },
+      {
+       "value": "green blue red yellow",
+       "label": "ludo.order_3"
+      },
+      {
+       "value": "green red yellow blue",
+       "label": "ludo.order_4"
+      },
+      {
+       "value": "green red blue yellow",
+       "label": "ludo.order_5"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

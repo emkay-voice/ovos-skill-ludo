@@ -1,0 +1,29 @@
+{
+  "skill_id": "ovos-skill-ludo.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-ludo",
+  "package_name": "ovos-skill-ludo",
+  "pip_spec": "ovos-skill-ludo",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Parchís",
+  "description": "Parchís con vuestro propio tablero y dados: decid cada jugada (\"verde 3 cinco adelante\", \"roja 1 sale\"), y Emkay lleva el tablero, las reglas danesas - estrellas, globos, mandar a casa - y a quién le toca, por nombre. Emkay también puede jugar un color. El tablero se ve en la pantalla. Di \"juega al parchís\".",
+  "examples": [
+    "juega al parchís",
+    "papá es verde, mamá es roja y tú eres azul",
+    "verde 3 cinco adelante",
+    "roja 1 sale",
+    "a quién le toca",
+    "dónde está verde 3",
+    "paso",
+    "deshacer",
+    "enseña las reglas"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "family",
+    "dice"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-ludo/main/icon.png"
+}

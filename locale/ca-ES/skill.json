@@ -1,0 +1,29 @@
+{
+  "skill_id": "ovos-skill-ludo.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-ludo",
+  "package_name": "ovos-skill-ludo",
+  "pip_spec": "ovos-skill-ludo",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Parxís",
+  "description": "Parxís amb el vostre propi tauler i daus: digueu cada jugada (\"verd 3 cinc endavant\", \"vermella 1 surt\"), i l'Emkay porta el tauler, les regles daneses - estrelles, globus, enviar a casa - i a qui li toca, pel nom. L'Emkay també pot jugar un color. El tauler es veu a la pantalla. Digues \"juga al parxís\".",
+  "examples": [
+    "juga al parxís",
+    "el pare és verd, la mare és vermella i tu ets blau",
+    "verd 3 cinc endavant",
+    "vermella 1 surt",
+    "a qui li toca",
+    "on és verd 3",
+    "passo",
+    "desfés",
+    "mostra les regles"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "family",
+    "dice"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-ludo/main/icon.png"
+}

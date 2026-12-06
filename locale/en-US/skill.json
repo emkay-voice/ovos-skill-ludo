@@ -1,0 +1,29 @@
+{
+  "skill_id": "ovos-skill-ludo.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-ludo",
+  "package_name": "ovos-skill-ludo",
+  "pip_spec": "ovos-skill-ludo",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Ludo",
+  "description": "Ludo with your own board and dice: say every move (\"green 3 five forward\", \"red 1 out\"), and Emkay keeps the board, the Danish rules - stars, globes, knocking home - and whose turn it is, by name. It can play a colour of its own too. The board is on the screen. Say \"play Ludo\".",
+  "examples": [
+    "play Ludo",
+    "dad is green, mum is red and you are blue",
+    "green 3 five forward",
+    "red 1 out",
+    "whose turn is it",
+    "where is green 3",
+    "pass",
+    "undo",
+    "show the rules"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "family",
+    "dice"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-ludo/main/icon.png"
+}

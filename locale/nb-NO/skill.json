@@ -1,0 +1,29 @@
+{
+  "skill_id": "ovos-skill-ludo.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-ludo",
+  "package_name": "ovos-skill-ludo",
+  "pip_spec": "ovos-skill-ludo",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Ludo",
+  "description": "Ludo med deres eget brett og terninger: si hvert trekk (\"grønn 3 fem fram\", \"rød 1 ut\"), så holder Emkay styr på brettet, de danske reglene - stjerner, globuser, slå hjem - og hvem sin tur det er, med navn. Emkay kan også spille en farge selv. Brettet vises på skjermen. Si \"spill ludo\".",
+  "examples": [
+    "spill ludo",
+    "pappa er grønn, mamma er rød og du er blå",
+    "grønn 3 fem fram",
+    "rød 1 ut",
+    "hvem sin tur er det",
+    "hvor står grønn 3",
+    "videre",
+    "angre",
+    "vis reglene"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "family",
+    "dice"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-ludo/main/icon.png"
+}

@@ -1,0 +1,29 @@
+{
+  "skill_id": "ovos-skill-ludo.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-ludo",
+  "package_name": "ovos-skill-ludo",
+  "pip_spec": "ovos-skill-ludo",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Partxisa",
+  "description": "Partxisa zuen taula eta dadoekin: esan mugimendu bakoitza (\"berdea 3 bost aurrera\", \"gorria 1 atera\"), eta Emkayk taula, Danimarkako arauak - izarrak, globoak, etxera bidaltzea - eta txanda gordetzen ditu, izenekin. Emkayk ere kolore bat joka dezake. Taula pantailan ikusten da. Esan \"jokatu ludo\".",
+  "examples": [
+    "jokatu ludo",
+    "aita berdea da, ama gorria da eta zu urdina zara",
+    "berdea 3 bost aurrera",
+    "gorria 1 atera",
+    "noren txanda da",
+    "non dago berdea 3",
+    "pasatu",
+    "desegin",
+    "erakutsi arauak"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "family",
+    "dice"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-ludo/main/icon.png"
+}

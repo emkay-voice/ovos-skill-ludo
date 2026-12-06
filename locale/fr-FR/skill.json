@@ -1,0 +1,29 @@
+{
+  "skill_id": "ovos-skill-ludo.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-ludo",
+  "package_name": "ovos-skill-ludo",
+  "pip_spec": "ovos-skill-ludo",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Petits chevaux",
+  "description": "Les petits chevaux avec votre propre plateau et vos dés : dites chaque coup (\"vert 3 cinq en avant\", \"rouge 1 sort\"), et Emkay garde le plateau, les règles danoises - étoiles, globes, renvois - et à qui c'est le tour, par prénom. Emkay peut aussi jouer une couleur. Le plateau est à l'écran. Dis \"joue au ludo\".",
+  "examples": [
+    "joue au ludo",
+    "papa est vert, maman est rouge et toi tu es bleu",
+    "vert 3 cinq en avant",
+    "rouge 1 sort",
+    "à qui le tour",
+    "où est vert 3",
+    "suivant",
+    "annuler",
+    "montre les règles"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "family",
+    "dice"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-ludo/main/icon.png"
+}

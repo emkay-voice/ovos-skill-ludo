@@ -1,0 +1,29 @@
+{
+  "skill_id": "ovos-skill-ludo.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-ludo",
+  "package_name": "ovos-skill-ludo",
+  "pip_spec": "ovos-skill-ludo",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Ludo",
+  "description": "Ludo met je eigen bord en dobbelstenen: zeg elke zet (\"groen 3 vijf vooruit\", \"rood 1 eruit\"), en Emkay houdt het bord, de Deense regels - sterren, globes, naar huis slaan - en de beurt bij, met namen. Emkay kan ook zelf een kleur spelen. Het bord staat op het scherm. Zeg \"speel ludo\".",
+  "examples": [
+    "speel ludo",
+    "papa is groen, mama is rood en jij bent blauw",
+    "groen 3 vijf vooruit",
+    "rood 1 eruit",
+    "wie is er aan de beurt",
+    "waar staat groen 3",
+    "verder",
+    "ongedaan maken",
+    "laat de regels zien"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "family",
+    "dice"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-ludo/main/icon.png"
+}

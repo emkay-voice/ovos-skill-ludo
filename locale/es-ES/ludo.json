@@ -1,0 +1,221 @@
+{
+ "lang": "es",
+ "title": "Parchís",
+ "names": [
+  "parchís",
+  "parchis",
+  "ludo",
+  "el parchís"
+ ],
+ "colours": {
+  "green": [
+   "verde",
+   "verdes"
+  ],
+  "yellow": [
+   "amarillo",
+   "amarilla",
+   "amarillas"
+  ],
+  "blue": [
+   "azul",
+   "azules"
+  ],
+  "red": [
+   "rojo",
+   "roja",
+   "rojas"
+  ]
+ },
+ "me": [
+  "tú",
+  "tu",
+  "emkay"
+ ],
+ "filler": [
+  "es",
+  "soy",
+  "eres",
+  "juega",
+  "juego",
+  "tiene",
+  "toma",
+  "y",
+  "el",
+  "la",
+  "con",
+  "color",
+  "entonces",
+  "vale"
+ ],
+ "same_as_last": [
+  "como la última vez",
+  "igual que la última vez",
+  "lo mismo"
+ ],
+ "out": [
+  "sale",
+  "fuera",
+  "saca",
+  "salir"
+ ],
+ "home_cmd": [
+  "a casa",
+  "ha sido comida",
+  "fue comida",
+  "vuelve a casa"
+ ],
+ "pass": [
+  "paso",
+  "siguiente",
+  "no hay jugada",
+  "no puedo mover",
+  "no saqué seis",
+  "siguiente jugador"
+ ],
+ "undo": [
+  "deshacer",
+  "retíralo",
+  "eso estaba mal",
+  "jugada equivocada"
+ ],
+ "where_q": [
+  "dónde está",
+  "dónde están"
+ ],
+ "turn_q": [
+  "a quién le toca",
+  "quién es el siguiente",
+  "quién va"
+ ],
+ "players_q": [
+  "quién juega qué",
+  "quién tiene qué color",
+  "quién juega",
+  "los jugadores"
+ ],
+ "help": [
+  "ayuda",
+  "cómo lo digo",
+  "qué tengo que decir"
+ ],
+ "quit": [
+  "deja de jugar",
+  "sal del juego",
+  "quiero parar",
+  "pausa el juego",
+  "para el juego"
+ ],
+ "restart": [
+  "empieza de nuevo",
+  "desde el principio",
+  "juego nuevo"
+ ],
+ "rules_q": [
+  "enseña las reglas",
+  "cuáles son las reglas",
+  "las reglas",
+  "reglas"
+ ],
+ "rules_heading": "Reglas",
+ "rules_page": [
+  "Jugad en vuestro propio tablero con vuestros dados; decid cada jugada, y Emkay lleva el tablero, las reglas y a quién le toca.",
+  "Di una jugada como color, ficha y casillas: verde 3 cinco adelante. Un seis saca una ficha: verde 1 sale.",
+  "Un seis da otra tirada. Con todas las fichas en casa hay tres tiradas para sacar un seis.",
+  "Una estrella lleva la ficha a la siguiente estrella - la última estrella directamente a la meta.",
+  "Un globo es seguro: si caes allí sobre otro color, tu ficha vuelve a casa - pero en tu propia casilla de salida, vuelve la suya.",
+  "Caer sobre una sola ficha de otro color la manda a casa. Caer sobre dos de un mismo color manda la tuya a casa.",
+  "La meta hay que alcanzarla exacta; lo que sobra se retrocede. Gana el primero con las cuatro fichas en la meta.",
+  "Emkay también puede jugar un color: tira, dice su jugada y vosotros movéis su ficha."
+ ],
+ "say": {
+  "intro": "¡Bienvenidos al parchís! Sacad el tablero y el dado.",
+  "welcome_back": "Bienvenidos de nuevo.",
+  "bye": "La partida está guardada, con todo el tablero. Di juega al parchís para seguir.",
+  "emkay": "Emkay",
+  "you": "ti",
+  "list": "{items} y {last}",
+  "rules": "Jugad en vuestro propio tablero con vuestros dados y decidme cada jugada - yo llevo el tablero y las reglas, y digo a quién le toca.",
+  "setup_ask": "¿Quién juega con qué color? Decid por ejemplo: papá es verde, mamá es roja, y tú eres azul. Solo juego si me toca un color.",
+  "setup_ask_again": "La última vez fue {last}. Decid como la última vez, o quién juega con qué color.",
+  "setup_again": "Decid quién juega con qué color, por ejemplo: papá es verde y mamá es roja. Al menos dos colores.",
+  "plays": "{name} juega con {colour}.",
+  "plays_short": "{name} {colour}",
+  "go": "Tirad el dado y decid vuestras jugadas, por ejemplo verde 3 cinco adelante, o verde 1 sale.",
+  "turn": "{name}, te toca con {colour}.",
+  "at_home": "{piece} está en casa.",
+  "in_goal": "{piece} está en la meta.",
+  "in_lane": "{piece} sube por su pasillo, a {left} de la meta.",
+  "on_round": "{piece} ha avanzado {steps} casillas, a {left} de la meta.",
+  "comes_out": "{piece} sale.",
+  "star": "¡{piece} cae en una estrella y salta a la siguiente estrella!",
+  "star_goal": "¡{piece} cae en la última estrella y salta directamente a la meta!",
+  "goal": "¡{piece} está en la meta!",
+  "globe": "{piece} está a salvo en un globo.",
+  "knocks": "¡{piece} manda a casa a {other} - lo siento, {name}!",
+  "bounced_home": "Ay - {piece} tiene que volver a casa.",
+  "six_again": "¡Un seis - {name} vuelve a tirar!",
+  "i_rolled_nothing": "He sacado {rolls} - no hay jugada.",
+  "i_rolled_out": "¡He sacado {roll}! Saca {piece}.",
+  "i_rolled_move": "He sacado {roll} - mueve {piece}.",
+  "emkay_won": "Todas mis fichas están en la meta - ¡he ganado! Buena partida a todos.",
+  "winner": "Las cuatro en la meta - ¡{name} ha ganado! ¡Enhorabuena!",
+  "help": "Di color, ficha y casillas: verde 3 cinco adelante. Verde 1 sale, con un seis. Paso, si no puedes mover. Deshacer, si una jugada estaba mal. Roja 2 a casa, si una ficha fue comida en el tablero. Pregunta a quién le toca, o dónde está verde 3.",
+  "undone": "La última jugada se ha deshecho.",
+  "nothing_to_undo": "No hay nada que deshacer.",
+  "say_move": "Di un color, una ficha y cuánto, por ejemplo verde 3 cinco adelante.",
+  "not_playing": "{colour} no juega.",
+  "which_piece": "¿Qué ficha {colour} - 1, 2, 3 o 4?",
+  "sent_home": "{piece} vuelve a casa.",
+  "how_far": "¿Cuánto avanza {piece} - qué has sacado?",
+  "die_is_six": "Un dado solo llega a seis.",
+  "needs_six": "{piece} está en casa - necesita un seis para salir.",
+  "moved": "{piece} avanza {steps}."
+ },
+ "panel": {
+  "turn": "Turno",
+  "home": "en casa",
+  "goal": "meta",
+  "won": "¡Ganador!",
+  "emkay_throws": "Emkay sacó"
+ },
+ "store": {
+  "name": "Parchís",
+  "description": "Parchís con vuestro propio tablero y dados: decid cada jugada (\"verde 3 cinco adelante\", \"roja 1 sale\"), y Emkay lleva el tablero, las reglas danesas - estrellas, globos, mandar a casa - y a quién le toca, por nombre. Emkay también puede jugar un color. El tablero se ve en la pantalla. Di \"juega al parchís\".",
+  "examples": [
+   "juega al parchís",
+   "papá es verde, mamá es roja y tú eres azul",
+   "verde 3 cinco adelante",
+   "roja 1 sale",
+   "a quién le toca",
+   "dónde está verde 3",
+   "paso",
+   "deshacer",
+   "enseña las reglas"
+  ]
+ },
+ "cp": {
+  "title": "Parchís",
+  "game": "La partida",
+  "none": "No hay partida guardada – di juega para empezar una.",
+  "playing": "La partida está en curso.",
+  "play": "Jugar en el dispositivo",
+  "started": "Empieza en el dispositivo.",
+  "reset": "Empezar de nuevo",
+  "was_reset": "La partida guardada se ha borrado.",
+  "confirm_reset": "¿Borrar la partida guardada?",
+  "stop": "Parar la partida",
+  "settings": "Ajustes",
+  "pictures": "Mostrar imágenes",
+  "layout": "Orientación de la pantalla",
+  "layout_auto": "Según la pantalla",
+  "layout_portrait": "Vertical",
+  "layout_landscape": "Horizontal",
+  "players": "Jugadores",
+  "turn": "A quién le toca"
+ },
+ "cp_order": {
+  "label": "Colores en el tablero",
+  "hint": "En el sentido de las agujas del reloj desde arriba a la izquierda, como en vuestro tablero."
+ }
+}

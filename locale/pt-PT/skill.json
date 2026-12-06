@@ -1,0 +1,29 @@
+{
+  "skill_id": "ovos-skill-ludo.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-ludo",
+  "package_name": "ovos-skill-ludo",
+  "pip_spec": "ovos-skill-ludo",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Ludo",
+  "description": "Ludo com o vosso próprio tabuleiro e dados: digam cada jogada (\"verde 3 cinco para a frente\", \"vermelho 1 sai\"), e a Emkay trata do tabuleiro, das regras dinamarquesas - estrelas, globos, mandar para casa - e de quem é a vez, pelo nome. A Emkay também pode jogar uma cor. O tabuleiro aparece no ecrã. Diz \"jogar ludo\".",
+  "examples": [
+    "jogar ludo",
+    "o pai é verde, a mãe é vermelho e tu és azul",
+    "verde 3 cinco para a frente",
+    "vermelho 1 sai",
+    "de quem é a vez",
+    "onde está verde 3",
+    "passo",
+    "desfazer",
+    "mostra as regras"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "family",
+    "dice"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-ludo/main/icon.png"
+}

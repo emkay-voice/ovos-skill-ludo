@@ -1,0 +1,222 @@
+{
+ "lang": "da",
+ "title": "Ludo",
+ "names": [
+  "ludo",
+  "ludospillet",
+  "ludo spillet",
+  "ludo med emkay"
+ ],
+ "colours": {
+  "green": [
+   "grøn",
+   "grønne"
+  ],
+  "yellow": [
+   "gul",
+   "gule"
+  ],
+  "blue": [
+   "blå"
+  ],
+  "red": [
+   "rød",
+   "røde"
+  ]
+ },
+ "me": [
+  "du",
+  "dig",
+  "emkay"
+ ],
+ "filler": [
+  "er",
+  "spiller",
+  "har",
+  "tager",
+  "og",
+  "den",
+  "med",
+  "så",
+  "skal",
+  "være",
+  "får",
+  "farve",
+  "okay",
+  "ok"
+ ],
+ "same_as_last": [
+  "samme som sidst",
+  "ligesom sidst",
+  "det samme som sidst",
+  "det samme"
+ ],
+ "out": [
+  "ud",
+  "kommer ud",
+  "går ud",
+  "sættes ud"
+ ],
+ "home_cmd": [
+  "hjem",
+  "går hjem",
+  "blev slået hjem",
+  "er slået hjem",
+  "tilbage hjem"
+ ],
+ "pass": [
+  "videre",
+  "pas",
+  "intet træk",
+  "jeg kan ikke flytte",
+  "ingen sekser",
+  "næste",
+  "næste spiller"
+ ],
+ "undo": [
+  "fortryd",
+  "tag det tilbage",
+  "det var forkert",
+  "forkert træk"
+ ],
+ "where_q": [
+  "hvor er",
+  "hvor står"
+ ],
+ "turn_q": [
+  "hvis tur",
+  "hvem er den næste",
+  "hvem skal",
+  "hvem er det"
+ ],
+ "players_q": [
+  "hvem spiller hvad",
+  "hvem har hvilken farve",
+  "hvem spiller med",
+  "spillerne"
+ ],
+ "help": [
+  "hjælp",
+  "hvordan siger jeg",
+  "hvad skal jeg sige"
+ ],
+ "quit": [
+  "stop spillet",
+  "slut spillet",
+  "jeg vil stoppe",
+  "pause spillet",
+  "hold pause"
+ ],
+ "restart": [
+  "start forfra",
+  "forfra",
+  "nyt spil"
+ ],
+ "rules_q": [
+  "vis reglerne",
+  "hvad er reglerne",
+  "reglerne",
+  "regler"
+ ],
+ "rules_heading": "Regler",
+ "rules_page": [
+  "Spil på jeres eget bræt med jeres egne terninger; sig hvert træk, så holder Emkay styr på brættet, reglerne og hvis tur det er.",
+  "Sig et træk som farve, brik og antal: grøn 3 fem frem. En sekser sætter en brik ud: grøn 1 ud.",
+  "En sekser giver et slag til. Står alle brikker hjemme, får man tre slag til at slå en sekser.",
+  "En stjerne sender brikken videre til næste stjerne - den sidste stjerne lige i mål.",
+  "En globus er sikker: lander man på en anden farve dér, går ens egen brik hjem - men på ens eget startfelt går deres hjem.",
+  "Lander man på en enkelt brik af en anden farve, går den hjem. Lander man på to af samme farve, går ens egen hjem.",
+  "Målet skal rammes præcist; resten går baglæns. Først med alle fire brikker i mål vinder.",
+  "Emkay kan også spille en farve: den slår og siger sit træk, og I flytter dens brik."
+ ],
+ "say": {
+  "intro": "Velkommen til Ludo! Find brættet og terningen frem.",
+  "welcome_back": "Velkommen tilbage til Ludo.",
+  "bye": "Spillet er gemt, med hele brættet. Sig spil Ludo for at fortsætte.",
+  "emkay": "Emkay",
+  "you": "dig",
+  "list": "{items} og {last}",
+  "rules": "Spil på jeres eget bræt med jeres egne terninger, og sig hvert træk til mig - jeg holder styr på brættet og reglerne, og siger hvis tur det er.",
+  "setup_ask": "Hvem spiller hvilken farve? Sig for eksempel: far er grøn, mor er rød, og du er blå. Jeg spiller kun med, hvis jeg får en farve.",
+  "setup_ask_again": "Sidst var det {last}. Sig samme som sidst, eller hvem der spiller hvilken farve.",
+  "setup_again": "Sig hvem der spiller hvilken farve, for eksempel: far er grøn og mor er rød. Mindst to farver.",
+  "plays": "{name} spiller {colour}.",
+  "plays_short": "{name} {colour}",
+  "go": "Slå med terningen og sig jeres træk, fx grøn 3 fem frem, eller grøn 1 ud.",
+  "turn": "{name}, det er din tur med {colour}.",
+  "at_home": "{piece} står hjemme.",
+  "in_goal": "{piece} er i mål.",
+  "in_lane": "{piece} er på vej op ad sin egen gang, {left} fra mål.",
+  "on_round": "{piece} er gået {steps} felter, {left} fra mål.",
+  "comes_out": "{piece} kommer ud.",
+  "star": "{piece} lander på en stjerne og hopper videre til næste stjerne!",
+  "star_goal": "{piece} lander på den sidste stjerne og hopper lige i mål!",
+  "goal": "{piece} er i mål!",
+  "globe": "{piece} står sikkert på en globus.",
+  "knocks": "{piece} slår {other} hjem - øv, {name}!",
+  "bounced_home": "Av - {piece} må selv gå hjem.",
+  "six_again": "En sekser - {name} slår igen!",
+  "i_rolled_nothing": "Jeg slog {rolls} - intet træk.",
+  "i_rolled_out": "Jeg slog {roll}! Sæt {piece} ud.",
+  "i_rolled_move": "Jeg slog {roll} - flyt {piece}.",
+  "emkay_won": "Alle mine brikker er i mål - jeg vandt! Godt spil, alle sammen.",
+  "winner": "Alle fire i mål - {name} har vundet! Tillykke!",
+  "help": "Sig farve, brik og antal: grøn 3 fem frem. Grøn 1 ud, med en sekser. Videre, hvis du ikke kan flytte. Fortryd, hvis et træk var forkert. Rød 2 hjem, hvis en brik blev slået hjem på brættet. Spørg hvis tur det er, eller hvor grøn 3 står.",
+  "undone": "Det sidste træk er taget tilbage.",
+  "nothing_to_undo": "Der er ikke noget at tage tilbage.",
+  "say_move": "Sig en farve, en brik og hvor langt, fx grøn 3 fem frem.",
+  "not_playing": "{colour} er ikke med i spillet.",
+  "which_piece": "Hvilken {colour} brik - 1, 2, 3 eller 4?",
+  "sent_home": "{piece} er sat hjem.",
+  "how_far": "Hvor langt skal {piece} - hvad slog du?",
+  "die_is_six": "En terning går kun til seks.",
+  "needs_six": "{piece} står hjemme - den skal have en sekser for at komme ud.",
+  "moved": "{piece} går {steps} frem."
+ },
+ "panel": {
+  "turn": "Tur",
+  "home": "hjemme",
+  "goal": "mål",
+  "won": "Vinder!",
+  "emkay_throws": "Emkay slog"
+ },
+ "store": {
+  "name": "Ludo",
+  "description": "Ludo med jeres eget bræt og terninger: sig hvert træk (\"grøn 3 fem frem\", \"rød 1 ud\"), så holder Emkay styr på brættet, de danske regler - stjerner, globusser, slå hjem - og hvis tur det er, med navn. Emkay kan også selv spille en farve. Brættet vises på skærmen. Sig \"spil Ludo\".",
+  "examples": [
+   "spil Ludo",
+   "far er grøn, mor er rød og du er blå",
+   "grøn 3 fem frem",
+   "rød 1 ud",
+   "hvis tur er det",
+   "hvor står grøn 3",
+   "videre",
+   "fortryd",
+   "vis reglerne"
+  ]
+ },
+ "cp": {
+  "title": "Ludo",
+  "game": "Spillet",
+  "none": "Intet gemt spil – sig spil for at starte et.",
+  "playing": "Spillet er i gang nu.",
+  "play": "Spil på enheden",
+  "started": "Det starter på enheden.",
+  "reset": "Start forfra",
+  "was_reset": "Det gemte spil er væk.",
+  "confirm_reset": "Smid det gemte spil væk?",
+  "stop": "Stop spillet",
+  "settings": "Indstillinger",
+  "pictures": "Vis billeder",
+  "layout": "Skærmens retning",
+  "layout_auto": "Som skærmen står",
+  "layout_portrait": "Stående",
+  "layout_landscape": "Liggende",
+  "players": "Spillere",
+  "turn": "Hvis tur"
+ },
+ "cp_order": {
+  "label": "Farver på brættet",
+  "hint": "Med uret fra øverste venstre hjørne, som på jeres eget bræt."
+ }
+}

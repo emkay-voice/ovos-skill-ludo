@@ -1,0 +1,220 @@
+{
+ "lang": "ca",
+ "title": "Parxís",
+ "names": [
+  "parxís",
+  "parxis",
+  "ludo",
+  "el parxís"
+ ],
+ "colours": {
+  "green": [
+   "verd",
+   "verda",
+   "verds"
+  ],
+  "yellow": [
+   "groc",
+   "groga",
+   "grogues"
+  ],
+  "blue": [
+   "blau",
+   "blava",
+   "blaves"
+  ],
+  "red": [
+   "vermell",
+   "vermella",
+   "vermelles"
+  ]
+ },
+ "me": [
+  "tu",
+  "emkay"
+ ],
+ "filler": [
+  "és",
+  "soc",
+  "ets",
+  "juga",
+  "jugo",
+  "té",
+  "agafa",
+  "i",
+  "el",
+  "la",
+  "amb",
+  "color",
+  "doncs",
+  "d'acord"
+ ],
+ "same_as_last": [
+  "com l'última vegada",
+  "igual que l'última vegada",
+  "el mateix"
+ ],
+ "out": [
+  "surt",
+  "fora",
+  "treu"
+ ],
+ "home_cmd": [
+  "a casa",
+  "l'han menjada",
+  "torna a casa"
+ ],
+ "pass": [
+  "passo",
+  "següent",
+  "no hi ha jugada",
+  "no puc moure",
+  "no he tret sis",
+  "següent jugador"
+ ],
+ "undo": [
+  "desfés",
+  "retira-ho",
+  "això estava malament",
+  "jugada equivocada"
+ ],
+ "where_q": [
+  "on és",
+  "on són"
+ ],
+ "turn_q": [
+  "a qui li toca",
+  "qui és el següent",
+  "qui va"
+ ],
+ "players_q": [
+  "qui juga què",
+  "qui té quin color",
+  "qui juga",
+  "els jugadors"
+ ],
+ "help": [
+  "ajuda",
+  "com ho dic",
+  "què he de dir"
+ ],
+ "quit": [
+  "deixa de jugar",
+  "surt del joc",
+  "vull parar",
+  "posa el joc en pausa",
+  "para el joc"
+ ],
+ "restart": [
+  "torna a començar",
+  "des del principi",
+  "joc nou"
+ ],
+ "rules_q": [
+  "mostra les regles",
+  "quines són les regles",
+  "les regles",
+  "regles"
+ ],
+ "rules_heading": "Regles",
+ "rules_page": [
+  "Jugueu al vostre tauler amb els vostres daus; digueu cada jugada, i l'Emkay porta el tauler, les regles i a qui li toca.",
+  "Digues una jugada com a color, fitxa i caselles: verd 3 cinc endavant. Un sis treu una fitxa: verd 1 surt.",
+  "Un sis dona una altra tirada. Amb totes les fitxes a casa es tenen tres tirades per treure un sis.",
+  "Una estrella porta la fitxa a l'estrella següent - l'última estrella directament a la meta.",
+  "Un globus és segur: si hi caus sobre un altre color, la teva fitxa torna a casa - però a la teva casella de sortida, hi torna la seva.",
+  "Caure sobre una sola fitxa d'un altre color l'envia a casa. Caure sobre dues d'un mateix color hi envia la teva.",
+  "La meta s'ha d'assolir exacta; el que sobra es retrocedeix. Guanya el primer amb les quatre fitxes a la meta.",
+  "L'Emkay també pot jugar un color: tira, diu la seva jugada, i vosaltres moveu la seva fitxa."
+ ],
+ "say": {
+  "intro": "Benvinguts al parxís! Traieu el tauler i el dau.",
+  "welcome_back": "Benvinguts de nou.",
+  "bye": "La partida està desada, amb tot el tauler. Digues juga al parxís per continuar.",
+  "emkay": "Emkay",
+  "you": "tu",
+  "list": "{items} i {last}",
+  "rules": "Jugueu al vostre tauler amb els vostres daus i digueu-me cada jugada - jo porto el tauler i les regles, i dic a qui li toca.",
+  "setup_ask": "Qui juga amb quin color? Digueu per exemple: el pare és verd, la mare és vermella, i tu ets blau. Només jugo si em toca un color.",
+  "setup_ask_again": "L'última vegada era {last}. Digueu com l'última vegada, o qui juga amb quin color.",
+  "setup_again": "Digueu qui juga amb quin color, per exemple: el pare és verd i la mare és vermella. Almenys dos colors.",
+  "plays": "{name} juga amb el {colour}.",
+  "plays_short": "{name} {colour}",
+  "go": "Tireu el dau i digueu les vostres jugades, per exemple verd 3 cinc endavant, o verd 1 surt.",
+  "turn": "{name}, et toca amb el {colour}.",
+  "at_home": "{piece} és a casa.",
+  "in_goal": "{piece} és a la meta.",
+  "in_lane": "{piece} puja pel seu passadís, a {left} de la meta.",
+  "on_round": "{piece} ha avançat {steps} caselles, a {left} de la meta.",
+  "comes_out": "{piece} surt.",
+  "star": "{piece} cau en una estrella i salta a l'estrella següent!",
+  "star_goal": "{piece} cau en l'última estrella i salta directament a la meta!",
+  "goal": "{piece} és a la meta!",
+  "globe": "{piece} és segura en un globus.",
+  "knocks": "{piece} envia {other} a casa - ho sento, {name}!",
+  "bounced_home": "Ai - {piece} ha de tornar a casa.",
+  "six_again": "Un sis - {name} torna a tirar!",
+  "i_rolled_nothing": "He tret {rolls} - no hi ha jugada.",
+  "i_rolled_out": "He tret {roll}! Treu {piece}.",
+  "i_rolled_move": "He tret {roll} - mou {piece}.",
+  "emkay_won": "Totes les meves fitxes són a la meta - he guanyat! Bona partida a tothom.",
+  "winner": "Les quatre a la meta - {name} ha guanyat! Felicitats!",
+  "help": "Digues color, fitxa i caselles: verd 3 cinc endavant. Verd 1 surt, amb un sis. Passo, si no pots moure. Desfés, si una jugada estava malament. Vermella 2 a casa, si una fitxa ha estat menjada al tauler. Pregunta a qui li toca, o on és verd 3.",
+  "undone": "L'última jugada s'ha desfet.",
+  "nothing_to_undo": "No hi ha res a desfer.",
+  "say_move": "Digues un color, una fitxa i quant, per exemple verd 3 cinc endavant.",
+  "not_playing": "El {colour} no juga.",
+  "which_piece": "Quina fitxa {colour} - 1, 2, 3 o 4?",
+  "sent_home": "{piece} torna a casa.",
+  "how_far": "Quant avança {piece} - què has tret?",
+  "die_is_six": "Un dau només arriba a sis.",
+  "needs_six": "{piece} és a casa - necessita un sis per sortir.",
+  "moved": "{piece} avança {steps}."
+ },
+ "panel": {
+  "turn": "Torn",
+  "home": "a casa",
+  "goal": "meta",
+  "won": "Guanyador!",
+  "emkay_throws": "L'Emkay ha tret"
+ },
+ "store": {
+  "name": "Parxís",
+  "description": "Parxís amb el vostre propi tauler i daus: digueu cada jugada (\"verd 3 cinc endavant\", \"vermella 1 surt\"), i l'Emkay porta el tauler, les regles daneses - estrelles, globus, enviar a casa - i a qui li toca, pel nom. L'Emkay també pot jugar un color. El tauler es veu a la pantalla. Digues \"juga al parxís\".",
+  "examples": [
+   "juga al parxís",
+   "el pare és verd, la mare és vermella i tu ets blau",
+   "verd 3 cinc endavant",
+   "vermella 1 surt",
+   "a qui li toca",
+   "on és verd 3",
+   "passo",
+   "desfés",
+   "mostra les regles"
+  ]
+ },
+ "cp": {
+  "title": "Parxís",
+  "game": "La partida",
+  "none": "No hi ha cap partida desada – digues juga per començar-ne una.",
+  "playing": "La partida està en curs.",
+  "play": "Juga al dispositiu",
+  "started": "Comença al dispositiu.",
+  "reset": "Torna a començar",
+  "was_reset": "La partida desada s'ha esborrat.",
+  "confirm_reset": "Esborrar la partida desada?",
+  "stop": "Para la partida",
+  "settings": "Configuració",
+  "pictures": "Mostra imatges",
+  "layout": "Orientació de la pantalla",
+  "layout_auto": "Segons la pantalla",
+  "layout_portrait": "Vertical",
+  "layout_landscape": "Horitzontal",
+  "players": "Jugadors",
+  "turn": "A qui li toca"
+ },
+ "cp_order": {
+  "label": "Colors al tauler",
+  "hint": "En el sentit de les agulles del rellotge des de dalt a l'esquerra, com al vostre tauler."
+ }
+}

@@ -1,0 +1,221 @@
+{
+ "lang": "en",
+ "title": "Ludo",
+ "names": [
+  "ludo",
+  "the ludo game",
+  "ludo with emkay"
+ ],
+ "colours": {
+  "green": [
+   "green"
+  ],
+  "yellow": [
+   "yellow"
+  ],
+  "blue": [
+   "blue"
+  ],
+  "red": [
+   "red"
+  ]
+ },
+ "me": [
+  "you",
+  "emkay"
+ ],
+ "filler": [
+  "is",
+  "are",
+  "am",
+  "plays",
+  "play",
+  "playing",
+  "has",
+  "takes",
+  "and",
+  "the",
+  "will",
+  "be",
+  "with",
+  "colour",
+  "color",
+  "then",
+  "so",
+  "okay",
+  "ok"
+ ],
+ "same_as_last": [
+  "same as last time",
+  "the same as last time",
+  "like last time",
+  "the same"
+ ],
+ "out": [
+  "out",
+  "comes out",
+  "goes out"
+ ],
+ "home_cmd": [
+  "home",
+  "goes home",
+  "was knocked home",
+  "back home"
+ ],
+ "pass": [
+  "pass",
+  "no move",
+  "i can't move",
+  "i cannot move",
+  "no six",
+  "next",
+  "next player"
+ ],
+ "undo": [
+  "undo",
+  "take it back",
+  "that was wrong",
+  "wrong move"
+ ],
+ "where_q": [
+  "where is",
+  "where are",
+  "where's"
+ ],
+ "turn_q": [
+  "whose turn",
+  "who is next",
+  "who's next",
+  "who is it"
+ ],
+ "players_q": [
+  "who plays what",
+  "who has which colour",
+  "who is playing",
+  "the players"
+ ],
+ "help": [
+  "help",
+  "how do i say",
+  "what do i say"
+ ],
+ "quit": [
+  "stop playing",
+  "quit the game",
+  "i want to stop",
+  "pause the game",
+  "stop the game"
+ ],
+ "restart": [
+  "start over",
+  "from the beginning",
+  "new game"
+ ],
+ "rules_q": [
+  "show the rules",
+  "what are the rules",
+  "the rules",
+  "rules"
+ ],
+ "rules_heading": "Rules",
+ "rules_page": [
+  "Play on your own board with your own dice; say every move, and Emkay keeps the board, the rules and whose turn it is.",
+  "Say a move as colour, piece and steps: green 3 five forward. A six takes a piece out: green 1 out.",
+  "A six gives another throw. With all pieces at home you get three throws to roll a six.",
+  "A star sends the piece on to the next star - the last star straight into the goal.",
+  "A globe is safe: land on another colour there and your own piece goes home - but on your own start square, theirs goes home.",
+  "Land on a single piece of another colour and it goes home. Land on two of one colour and yours goes home.",
+  "The goal must be hit exactly; what is left over walks back. First with all four pieces in the goal wins.",
+  "Emkay can play a colour too: it rolls and says its move, and you move its piece."
+ ],
+ "say": {
+  "intro": "Welcome to Ludo! Get the board and the dice.",
+  "welcome_back": "Welcome back to Ludo.",
+  "bye": "The game is saved, board and all. Say play Ludo to go on.",
+  "emkay": "Emkay",
+  "you": "you",
+  "list": "{items} and {last}",
+  "rules": "Play on your own board with your own dice, and tell me every move - I keep the board and the rules, and say whose turn it is.",
+  "setup_ask": "Who is playing which colour? Say for example: dad is green, mum is red, and you are blue. I only play if I get a colour.",
+  "setup_ask_again": "Last time it was {last}. Say the same as last time, or who plays which colour.",
+  "setup_again": "Tell me who plays which colour, for example: dad is green and mum is red. At least two colours.",
+  "plays": "{name} plays {colour}.",
+  "plays_short": "{name} {colour}",
+  "go": "Throw the die and tell me the moves, like green 3 five forward, or green 1 out.",
+  "turn": "{name}, your turn with {colour}.",
+  "at_home": "{piece} is at home.",
+  "in_goal": "{piece} is in the goal.",
+  "in_lane": "{piece} is on its way up its own lane, {left} from the goal.",
+  "on_round": "{piece} has gone {steps} squares, {left} from the goal.",
+  "comes_out": "{piece} comes out.",
+  "star": "{piece} lands on a star and jumps on to the next star!",
+  "star_goal": "{piece} lands on the last star and jumps straight into the goal!",
+  "goal": "{piece} is in the goal!",
+  "globe": "{piece} is safe on a globe.",
+  "knocks": "{piece} knocks {other} home - sorry, {name}!",
+  "bounced_home": "Ouch - {piece} has to go home itself.",
+  "six_again": "A six - {name} throws again!",
+  "i_rolled_nothing": "I threw {rolls} - no move.",
+  "i_rolled_out": "I threw {roll}! Put {piece} out.",
+  "i_rolled_move": "I threw {roll} - move {piece}.",
+  "emkay_won": "All my pieces are in the goal - I won! Good game, everybody.",
+  "winner": "All four in the goal - {name} has won! Congratulations!",
+  "help": "Say colour, piece and steps: green 3 five forward. Green 1 out, with a six. Pass, if you cannot move. Undo, if a move was wrong. Red 2 home, if a piece was knocked home on the board. Ask whose turn it is, or where green 3 is.",
+  "undone": "The last move is taken back.",
+  "nothing_to_undo": "There is nothing to take back.",
+  "say_move": "Say a colour, a piece and how far, like green 3 five forward.",
+  "not_playing": "{colour} is not in this game.",
+  "which_piece": "Which {colour} piece - 1, 2, 3 or 4?",
+  "sent_home": "{piece} is put home.",
+  "how_far": "How far does {piece} go - what did you throw?",
+  "die_is_six": "A die only goes up to six.",
+  "needs_six": "{piece} is at home - it needs a six to come out.",
+  "moved": "{piece} goes {steps} forward."
+ },
+ "panel": {
+  "turn": "Turn",
+  "home": "home",
+  "goal": "goal",
+  "won": "Winner!",
+  "emkay_throws": "Emkay threw"
+ },
+ "store": {
+  "name": "Ludo",
+  "description": "Ludo with your own board and dice: say every move (\"green 3 five forward\", \"red 1 out\"), and Emkay keeps the board, the Danish rules - stars, globes, knocking home - and whose turn it is, by name. It can play a colour of its own too. The board is on the screen. Say \"play Ludo\".",
+  "examples": [
+   "play Ludo",
+   "dad is green, mum is red and you are blue",
+   "green 3 five forward",
+   "red 1 out",
+   "whose turn is it",
+   "where is green 3",
+   "pass",
+   "undo",
+   "show the rules"
+  ]
+ },
+ "cp": {
+  "title": "Ludo",
+  "game": "The game",
+  "none": "No saved game – say play to start one.",
+  "playing": "The game is on now.",
+  "play": "Play on the device",
+  "started": "It starts on the device.",
+  "reset": "Start over",
+  "was_reset": "The saved game is gone.",
+  "confirm_reset": "Throw the saved game away?",
+  "stop": "Stop the game",
+  "settings": "Settings",
+  "pictures": "Show pictures",
+  "layout": "Screen layout",
+  "layout_auto": "As the screen stands",
+  "layout_portrait": "Standing (portrait)",
+  "layout_landscape": "Lying (landscape)",
+  "players": "Players",
+  "turn": "Whose turn"
+ },
+ "cp_order": {
+  "label": "Colours on the board",
+  "hint": "Clockwise from the top left, as on your own board."
+ }
+}

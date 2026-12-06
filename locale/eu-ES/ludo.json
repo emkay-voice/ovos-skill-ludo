@@ -1,0 +1,211 @@
+{
+ "lang": "eu",
+ "title": "Partxisa",
+ "names": [
+  "partxisa",
+  "partxis",
+  "ludo",
+  "partxis jokoa"
+ ],
+ "colours": {
+  "green": [
+   "berdea",
+   "berde"
+  ],
+  "yellow": [
+   "horia",
+   "hori"
+  ],
+  "blue": [
+   "urdina",
+   "urdin"
+  ],
+  "red": [
+   "gorria",
+   "gorri"
+  ]
+ },
+ "me": [
+  "zu",
+  "emkay"
+ ],
+ "filler": [
+  "da",
+  "naiz",
+  "zara",
+  "jokatzen",
+  "du",
+  "hartzen",
+  "eta",
+  "kolorea",
+  "beraz",
+  "ados"
+ ],
+ "same_as_last": [
+  "azken aldian bezala",
+  "aurrekoan bezala",
+  "berdin"
+ ],
+ "out": [
+  "atera",
+  "kanpora",
+  "irten"
+ ],
+ "home_cmd": [
+  "etxera",
+  "jan diote",
+  "etxera itzuli"
+ ],
+ "pass": [
+  "pasatu",
+  "hurrengoa",
+  "ez dago mugimendurik",
+  "ezin dut mugitu",
+  "ez dut seirik atera",
+  "hurrengo jokalaria"
+ ],
+ "undo": [
+  "desegin",
+  "atzera bota",
+  "hori gaizki zegoen",
+  "mugimendu okerra"
+ ],
+ "where_q": [
+  "non dago",
+  "non daude"
+ ],
+ "turn_q": [
+  "noren txanda da",
+  "nor da hurrengoa",
+  "nori tokatzen zaio"
+ ],
+ "players_q": [
+  "nork jokatzen du zer",
+  "nork du zein kolore",
+  "nor ari da jokatzen",
+  "jokalariak"
+ ],
+ "help": [
+  "laguntza",
+  "nola esaten dut",
+  "zer esan behar dut"
+ ],
+ "quit": [
+  "utzi jokatzeari",
+  "irten jokotik",
+  "gelditu nahi dut",
+  "pausatu jokoa",
+  "gelditu jokoa"
+ ],
+ "restart": [
+  "hasi berriro",
+  "hasieratik",
+  "joko berria"
+ ],
+ "rules_q": [
+  "erakutsi arauak",
+  "zeintzuk dira arauak",
+  "arauak"
+ ],
+ "rules_heading": "Arauak",
+ "rules_page": [
+  "Jokatu zuen taulan zuen dadoekin; esan mugimendu bakoitza, eta Emkayk taula, arauak eta txanda gordetzen ditu.",
+  "Esan mugimendua kolore, fitxa eta lauki gisa: berdea 3 bost aurrera. Sei batek fitxa ateratzen du: berdea 1 atera.",
+  "Sei batek beste jaurtiketa bat ematen du. Fitxa guztiak etxean daudenean, hiru jaurtiketa dituzu sei bat ateratzeko.",
+  "Izar batek fitxa hurrengo izarrera bidaltzen du - azken izarrak zuzenean helmugara.",
+  "Globo bat segurua da: beste kolore baten gainera erortzen bazara, zure fitxa etxera doa - baina zure irteerako laukian, haiena doa etxera.",
+  "Beste kolore bateko fitxa bakar baten gainera erortzeak etxera bidaltzen du. Kolore bereko biren gainera erortzeak zurea bidaltzen du.",
+  "Helmuga zehazki jo behar da; soberakoa atzera doa. Lau fitxak helmugan lehenik dituenak irabazten du.",
+  "Emkayk ere kolore bat joka dezake: dadoa botatzen du, bere mugimendua esaten du, eta zuek mugitzen duzue bere fitxa."
+ ],
+ "say": {
+  "intro": "Ongi etorri Partxisera! Atera taula eta dadoa.",
+  "welcome_back": "Ongi etorri berriro.",
+  "bye": "Jokoa gordeta dago, taula osoarekin. Esan jokatu ludo jarraitzeko.",
+  "emkay": "Emkay",
+  "you": "zu",
+  "list": "{items} eta {last}",
+  "rules": "Jokatu zuen taulan zuen dadoekin eta esadazue mugimendu bakoitza - nik taula eta arauak gordetzen ditut, eta noren txanda den esaten dut.",
+  "setup_ask": "Nork jokatzen du zein kolorerekin? Esan adibidez: aita berdea da, ama gorria da, eta zu urdina zara. Kolore bat ematen badidazue bakarrik jokatzen dut.",
+  "setup_ask_again": "Azken aldian {last} izan zen. Esan azken aldian bezala, edo nork jokatzen duen zein kolorerekin.",
+  "setup_again": "Esan nork jokatzen duen zein kolorerekin, adibidez: aita berdea da eta ama gorria da. Gutxienez bi kolore.",
+  "plays": "{name}: {colour}.",
+  "plays_short": "{name} {colour}",
+  "go": "Bota dadoa eta esan zuen mugimenduak, adibidez berdea 3 bost aurrera, edo berdea 1 atera.",
+  "turn": "{name}, zure txanda da, {colour}.",
+  "at_home": "{piece} etxean dago.",
+  "in_goal": "{piece} helmugan dago.",
+  "in_lane": "{piece} bere korridorean gora doa, helmugatik {left}era.",
+  "on_round": "{piece}k {steps} lauki egin ditu, helmugatik {left}era.",
+  "comes_out": "{piece} ateratzen da.",
+  "star": "{piece} izar batera erori eta hurrengo izarrera salto egiten du!",
+  "star_goal": "{piece} azken izarrera erori eta zuzenean helmugara salto egiten du!",
+  "goal": "{piece} helmugan dago!",
+  "globe": "{piece} seguru dago globo batean.",
+  "knocks": "{piece}k {other} etxera bidaltzen du - sentitzen dut, {name}!",
+  "bounced_home": "Ai - {piece} etxera itzuli behar da.",
+  "six_again": "Sei bat - {name}k berriro botatzen du!",
+  "i_rolled_nothing": "{rolls} atera dut - ez dago mugimendurik.",
+  "i_rolled_out": "{roll} atera dut! Atera {piece}.",
+  "i_rolled_move": "{roll} atera dut - mugitu {piece}.",
+  "emkay_won": "Nire fitxa guztiak helmugan daude - irabazi dut! Joko ona, guztioi.",
+  "winner": "Laurak helmugan - {name}k irabazi du! Zorionak!",
+  "help": "Esan kolorea, fitxa eta laukiak: berdea 3 bost aurrera. Berdea 1 atera, sei batekin. Pasatu, ezin baduzu mugitu. Desegin, mugimendu bat gaizki bazegoen. Gorria 2 etxera, fitxa bat taulan jan badute. Galdetu noren txanda den, edo non dagoen berdea 3.",
+  "undone": "Azken mugimendua desegin da.",
+  "nothing_to_undo": "Ez dago ezer desegiteko.",
+  "say_move": "Esan kolore bat, fitxa bat eta zenbat, adibidez berdea 3 bost aurrera.",
+  "not_playing": "{colour} ez dago jokoan.",
+  "which_piece": "Zein fitxa {colour} - 1, 2, 3 edo 4?",
+  "sent_home": "{piece} etxera itzuli da.",
+  "how_far": "Zenbat aurreratzen da {piece} - zer atera duzu?",
+  "die_is_six": "Dado batek seira arte bakarrik iristen da.",
+  "needs_six": "{piece} etxean dago - sei bat behar du ateratzeko.",
+  "moved": "{piece} {steps} aurreratzen da."
+ },
+ "panel": {
+  "turn": "Txanda",
+  "home": "etxean",
+  "goal": "helmuga",
+  "won": "Irabazlea!",
+  "emkay_throws": "Emkayk atera du"
+ },
+ "store": {
+  "name": "Partxisa",
+  "description": "Partxisa zuen taula eta dadoekin: esan mugimendu bakoitza (\"berdea 3 bost aurrera\", \"gorria 1 atera\"), eta Emkayk taula, Danimarkako arauak - izarrak, globoak, etxera bidaltzea - eta txanda gordetzen ditu, izenekin. Emkayk ere kolore bat joka dezake. Taula pantailan ikusten da. Esan \"jokatu ludo\".",
+  "examples": [
+   "jokatu ludo",
+   "aita berdea da, ama gorria da eta zu urdina zara",
+   "berdea 3 bost aurrera",
+   "gorria 1 atera",
+   "noren txanda da",
+   "non dago berdea 3",
+   "pasatu",
+   "desegin",
+   "erakutsi arauak"
+  ]
+ },
+ "cp": {
+  "title": "Partxisa",
+  "game": "Jokoa",
+  "none": "Ez dago gordetako jokorik – esan jokatu bat hasteko.",
+  "playing": "Jokoa martxan dago.",
+  "play": "Jokatu gailuan",
+  "started": "Gailuan hasten da.",
+  "reset": "Hasi berriro",
+  "was_reset": "Gordetako jokoa ezabatu da.",
+  "confirm_reset": "Gordetako jokoa ezabatu?",
+  "stop": "Gelditu jokoa",
+  "settings": "Ezarpenak",
+  "pictures": "Erakutsi irudiak",
+  "layout": "Pantailaren norabidea",
+  "layout_auto": "Pantaila dagoen bezala",
+  "layout_portrait": "Bertikala",
+  "layout_landscape": "Horizontala",
+  "players": "Jokalariak",
+  "turn": "Noren txanda"
+ },
+ "cp_order": {
+  "label": "Koloreak taulan",
+  "hint": "Erlojuaren norabidean goiko ezkerreko ertzetik, zuen taulan bezala."
+ }
+}

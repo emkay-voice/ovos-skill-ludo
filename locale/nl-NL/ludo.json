@@ -1,0 +1,218 @@
+{
+ "lang": "nl",
+ "title": "Ludo",
+ "names": [
+  "ludo",
+  "het ludospel",
+  "ludo spel"
+ ],
+ "colours": {
+  "green": [
+   "groen",
+   "groene"
+  ],
+  "yellow": [
+   "geel",
+   "gele"
+  ],
+  "blue": [
+   "blauw",
+   "blauwe"
+  ],
+  "red": [
+   "rood",
+   "rode"
+  ]
+ },
+ "me": [
+  "jij",
+  "jou",
+  "emkay"
+ ],
+ "filler": [
+  "is",
+  "ben",
+  "speelt",
+  "speel",
+  "heeft",
+  "neemt",
+  "en",
+  "de",
+  "met",
+  "kleur",
+  "dus",
+  "oké"
+ ],
+ "same_as_last": [
+  "zoals vorige keer",
+  "hetzelfde als vorige keer",
+  "hetzelfde"
+ ],
+ "out": [
+  "eruit",
+  "uit",
+  "komt eruit",
+  "op"
+ ],
+ "home_cmd": [
+  "naar huis",
+  "is geslagen",
+  "werd geslagen",
+  "terug naar huis"
+ ],
+ "pass": [
+  "verder",
+  "pas",
+  "geen zet",
+  "ik kan niet zetten",
+  "geen zes",
+  "volgende",
+  "volgende speler"
+ ],
+ "undo": [
+  "ongedaan maken",
+  "neem het terug",
+  "dat was fout",
+  "verkeerde zet"
+ ],
+ "where_q": [
+  "waar is",
+  "waar zijn",
+  "waar staat"
+ ],
+ "turn_q": [
+  "wie is er aan de beurt",
+  "wie is de volgende",
+  "wie mag"
+ ],
+ "players_q": [
+  "wie speelt wat",
+  "wie heeft welke kleur",
+  "wie speelt mee",
+  "de spelers"
+ ],
+ "help": [
+  "help",
+  "hoe zeg ik",
+  "wat moet ik zeggen"
+ ],
+ "quit": [
+  "stop met spelen",
+  "stop het spel",
+  "ik wil stoppen",
+  "pauzeer het spel",
+  "spel stoppen"
+ ],
+ "restart": [
+  "opnieuw beginnen",
+  "van voren af aan",
+  "nieuw spel"
+ ],
+ "rules_q": [
+  "laat de regels zien",
+  "wat zijn de regels",
+  "de regels",
+  "regels"
+ ],
+ "rules_heading": "Regels",
+ "rules_page": [
+  "Speel op je eigen bord met je eigen dobbelstenen; zeg elke zet, en Emkay houdt het bord, de regels en de beurt bij.",
+  "Zeg een zet als kleur, pion en stappen: groen 3 vijf vooruit. Een zes zet een pion op het bord: groen 1 eruit.",
+  "Een zes geeft nog een worp. Staan alle pionnen thuis, dan krijg je drie worpen om een zes te gooien.",
+  "Een ster stuurt de pion door naar de volgende ster - de laatste ster meteen het doel in.",
+  "Een globe is veilig: land je daar op een andere kleur, dan gaat je eigen pion naar huis - maar op je eigen startvak gaat die van hen naar huis.",
+  "Land je op een enkele pion van een andere kleur, dan gaat die naar huis. Land je op twee van één kleur, dan gaat die van jou naar huis.",
+  "Het doel moet precies geraakt worden; wat overblijft loopt terug. Wie als eerste alle vier pionnen in het doel heeft, wint.",
+  "Emkay kan ook een kleur spelen: hij gooit en zegt zijn zet, en jullie zetten zijn pion."
+ ],
+ "say": {
+  "intro": "Welkom bij Ludo! Pak het bord en de dobbelsteen.",
+  "welcome_back": "Welkom terug.",
+  "bye": "Het spel is bewaard, met het hele bord. Zeg speel ludo om verder te gaan.",
+  "emkay": "Emkay",
+  "you": "jou",
+  "list": "{items} en {last}",
+  "rules": "Speel op je eigen bord met je eigen dobbelstenen en zeg me elke zet - ik houd het bord en de regels bij, en zeg wie er aan de beurt is.",
+  "setup_ask": "Wie speelt welke kleur? Zeg bijvoorbeeld: papa is groen, mama is rood, en jij bent blauw. Ik speel alleen mee als ik een kleur krijg.",
+  "setup_ask_again": "Vorige keer was het {last}. Zeg zoals vorige keer, of wie welke kleur speelt.",
+  "setup_again": "Zeg wie welke kleur speelt, bijvoorbeeld: papa is groen en mama is rood. Minstens twee kleuren.",
+  "plays": "{name} speelt {colour}.",
+  "plays_short": "{name} {colour}",
+  "go": "Gooi de dobbelsteen en zeg jullie zetten, bijvoorbeeld groen 3 vijf vooruit, of groen 1 eruit.",
+  "turn": "{name}, jij bent aan de beurt met {colour}.",
+  "at_home": "{piece} staat thuis.",
+  "in_goal": "{piece} is in het doel.",
+  "in_lane": "{piece} is op weg naar het doel, nog {left} te gaan.",
+  "on_round": "{piece} heeft {steps} vakken gelopen, nog {left} tot het doel.",
+  "comes_out": "{piece} komt eruit.",
+  "star": "{piece} landt op een ster en springt door naar de volgende ster!",
+  "star_goal": "{piece} landt op de laatste ster en springt meteen het doel in!",
+  "goal": "{piece} is in het doel!",
+  "globe": "{piece} staat veilig op een globe.",
+  "knocks": "{piece} slaat {other} naar huis - jammer, {name}!",
+  "bounced_home": "Au - {piece} moet zelf naar huis.",
+  "six_again": "Een zes - {name} gooit nog een keer!",
+  "i_rolled_nothing": "Ik gooide {rolls} - geen zet.",
+  "i_rolled_out": "Ik gooide {roll}! Zet {piece} op het bord.",
+  "i_rolled_move": "Ik gooide {roll} - zet {piece}.",
+  "emkay_won": "Al mijn pionnen zijn in het doel - ik heb gewonnen! Goed gespeeld, allemaal.",
+  "winner": "Alle vier in het doel - {name} heeft gewonnen! Gefeliciteerd!",
+  "help": "Zeg kleur, pion en stappen: groen 3 vijf vooruit. Groen 1 eruit, met een zes. Verder, als je niet kunt zetten. Ongedaan maken, als een zet fout was. Rood 2 naar huis, als een pion op het bord geslagen is. Vraag wie er aan de beurt is, of waar groen 3 staat.",
+  "undone": "De laatste zet is teruggenomen.",
+  "nothing_to_undo": "Er is niets om terug te nemen.",
+  "say_move": "Zeg een kleur, een pion en hoe ver, bijvoorbeeld groen 3 vijf vooruit.",
+  "not_playing": "{colour} doet niet mee.",
+  "which_piece": "Welke {colour} pion - 1, 2, 3 of 4?",
+  "sent_home": "{piece} is naar huis gezet.",
+  "how_far": "Hoe ver gaat {piece} - wat gooide je?",
+  "die_is_six": "Een dobbelsteen gaat maar tot zes.",
+  "needs_six": "{piece} staat thuis - hij heeft een zes nodig om eruit te komen.",
+  "moved": "{piece} gaat {steps} vooruit."
+ },
+ "panel": {
+  "turn": "Beurt",
+  "home": "thuis",
+  "goal": "doel",
+  "won": "Winnaar!",
+  "emkay_throws": "Emkay gooide"
+ },
+ "store": {
+  "name": "Ludo",
+  "description": "Ludo met je eigen bord en dobbelstenen: zeg elke zet (\"groen 3 vijf vooruit\", \"rood 1 eruit\"), en Emkay houdt het bord, de Deense regels - sterren, globes, naar huis slaan - en de beurt bij, met namen. Emkay kan ook zelf een kleur spelen. Het bord staat op het scherm. Zeg \"speel ludo\".",
+  "examples": [
+   "speel ludo",
+   "papa is groen, mama is rood en jij bent blauw",
+   "groen 3 vijf vooruit",
+   "rood 1 eruit",
+   "wie is er aan de beurt",
+   "waar staat groen 3",
+   "verder",
+   "ongedaan maken",
+   "laat de regels zien"
+  ]
+ },
+ "cp": {
+  "title": "Ludo",
+  "game": "Het spel",
+  "none": "Geen bewaard spel – zeg speel om er een te beginnen.",
+  "playing": "Het spel is nu bezig.",
+  "play": "Speel op het apparaat",
+  "started": "Het begint op het apparaat.",
+  "reset": "Opnieuw beginnen",
+  "was_reset": "Het bewaarde spel is weg.",
+  "confirm_reset": "Het bewaarde spel weggooien?",
+  "stop": "Stop het spel",
+  "settings": "Instellingen",
+  "pictures": "Afbeeldingen tonen",
+  "layout": "Schermstand",
+  "layout_auto": "Zoals het scherm staat",
+  "layout_portrait": "Staand",
+  "layout_landscape": "Liggend",
+  "players": "Spelers",
+  "turn": "Wie is aan de beurt"
+ },
+ "cp_order": {
+  "label": "Kleuren op het bord",
+  "hint": "Met de klok mee vanaf linksboven, zoals op je eigen bord."
+ }
+}

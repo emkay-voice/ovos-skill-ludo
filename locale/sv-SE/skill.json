@@ -1,0 +1,29 @@
+{
+  "skill_id": "ovos-skill-ludo.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-ludo",
+  "package_name": "ovos-skill-ludo",
+  "pip_spec": "ovos-skill-ludo",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Ludo",
+  "description": "Ludo med ert eget bräde och tärningar: säg varje drag (\"grön 3 fem framåt\", \"röd 1 ut\"), så håller Emkay koll på brädet, de danska reglerna - stjärnor, jordglober, slå ut - och vems tur det är, med namn. Emkay kan också spela en färg själv. Brädet visas på skärmen. Säg \"spela ludo\".",
+  "examples": [
+    "spela ludo",
+    "pappa är grön, mamma är röd och du är blå",
+    "grön 3 fem framåt",
+    "röd 1 ut",
+    "vems tur är det",
+    "var står grön 3",
+    "vidare",
+    "ångra",
+    "visa reglerna"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "family",
+    "dice"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-ludo/main/icon.png"
+}

@@ -1,0 +1,220 @@
+{
+ "lang": "it",
+ "title": "Ludo",
+ "names": [
+  "ludo",
+  "il ludo",
+  "il gioco del ludo"
+ ],
+ "colours": {
+  "green": [
+   "verde",
+   "verdi"
+  ],
+  "yellow": [
+   "giallo",
+   "gialla",
+   "gialli"
+  ],
+  "blue": [
+   "blu",
+   "azzurro"
+  ],
+  "red": [
+   "rosso",
+   "rossa",
+   "rossi"
+  ]
+ },
+ "me": [
+  "tu",
+  "te",
+  "emkay"
+ ],
+ "filler": [
+  "è",
+  "sono",
+  "sei",
+  "gioca",
+  "gioco",
+  "ha",
+  "prende",
+  "e",
+  "il",
+  "la",
+  "con",
+  "colore",
+  "allora",
+  "va bene"
+ ],
+ "same_as_last": [
+  "come l'ultima volta",
+  "uguale all'ultima volta",
+  "lo stesso"
+ ],
+ "out": [
+  "fuori",
+  "esce",
+  "entra"
+ ],
+ "home_cmd": [
+  "a casa",
+  "è stata mangiata",
+  "torna a casa"
+ ],
+ "pass": [
+  "passo",
+  "avanti",
+  "nessuna mossa",
+  "non posso muovere",
+  "niente sei",
+  "prossimo",
+  "prossimo giocatore"
+ ],
+ "undo": [
+  "annulla",
+  "ritira",
+  "era sbagliato",
+  "mossa sbagliata"
+ ],
+ "where_q": [
+  "dov'è",
+  "dove sono",
+  "dove si trova"
+ ],
+ "turn_q": [
+  "a chi tocca",
+  "chi è il prossimo",
+  "chi va"
+ ],
+ "players_q": [
+  "chi gioca cosa",
+  "chi ha quale colore",
+  "chi gioca",
+  "i giocatori"
+ ],
+ "help": [
+  "aiuto",
+  "come lo dico",
+  "cosa devo dire"
+ ],
+ "quit": [
+  "smetti di giocare",
+  "esci dal gioco",
+  "voglio smettere",
+  "metti in pausa il gioco",
+  "ferma il gioco"
+ ],
+ "restart": [
+  "ricomincia",
+  "dall'inizio",
+  "nuova partita"
+ ],
+ "rules_q": [
+  "mostra le regole",
+  "quali sono le regole",
+  "le regole",
+  "regole"
+ ],
+ "rules_heading": "Regole",
+ "rules_page": [
+  "Giocate sulla vostra tavola con i vostri dadi; dite ogni mossa, ed Emkay tiene la tavola, le regole e a chi tocca.",
+  "Di' una mossa come colore, pedina e passi: verde 3 cinque avanti. Un sei fa uscire una pedina: verde 1 fuori.",
+  "Un sei dà un altro tiro. Con tutte le pedine a casa si hanno tre tiri per fare sei.",
+  "Una stella manda la pedina alla stella successiva - l'ultima stella dritta al traguardo.",
+  "Un globo è sicuro: se ci finisci sopra un altro colore, è la tua pedina a tornare a casa - ma sulla tua casella di partenza torna la loro.",
+  "Finire su una sola pedina di un altro colore la manda a casa. Finire su due dello stesso colore manda a casa la tua.",
+  "Il traguardo va raggiunto esatto; il resto torna indietro. Vince chi porta per primo tutte e quattro le pedine al traguardo.",
+  "Anche Emkay può giocare un colore: tira, dice la sua mossa, e voi spostate la sua pedina."
+ ],
+ "say": {
+  "intro": "Benvenuti a Ludo! Prendete la tavola e il dado.",
+  "welcome_back": "Bentornati.",
+  "bye": "La partita è salvata, con tutta la tavola. Di' gioca a ludo per continuare.",
+  "emkay": "Emkay",
+  "you": "te",
+  "list": "{items} e {last}",
+  "rules": "Giocate sulla vostra tavola con i vostri dadi e ditemi ogni mossa - io tengo la tavola e le regole, e dico a chi tocca.",
+  "setup_ask": "Chi gioca con quale colore? Dite per esempio: papà è verde, mamma è rossa, e tu sei blu. Gioco solo se ho un colore.",
+  "setup_ask_again": "L'ultima volta era {last}. Dite come l'ultima volta, o chi gioca con quale colore.",
+  "setup_again": "Dite chi gioca con quale colore, per esempio: papà è verde e mamma è rossa. Almeno due colori.",
+  "plays": "{name} gioca con il {colour}.",
+  "plays_short": "{name} {colour}",
+  "go": "Tirate il dado e dite le vostre mosse, per esempio verde 3 cinque avanti, o verde 1 fuori.",
+  "turn": "{name}, tocca a te con il {colour}.",
+  "at_home": "{piece} è a casa.",
+  "in_goal": "{piece} è al traguardo.",
+  "in_lane": "{piece} sale nel suo corridoio, a {left} dal traguardo.",
+  "on_round": "{piece} ha fatto {steps} caselle, a {left} dal traguardo.",
+  "comes_out": "{piece} esce.",
+  "star": "{piece} finisce su una stella e salta alla stella successiva!",
+  "star_goal": "{piece} finisce sull'ultima stella e salta dritta al traguardo!",
+  "goal": "{piece} è al traguardo!",
+  "globe": "{piece} è al sicuro su un globo.",
+  "knocks": "{piece} manda a casa {other} - mi dispiace, {name}!",
+  "bounced_home": "Ahi - {piece} deve tornare a casa.",
+  "six_again": "Un sei - {name} tira ancora!",
+  "i_rolled_nothing": "Ho fatto {rolls} - nessuna mossa.",
+  "i_rolled_out": "Ho fatto {roll}! Fai uscire {piece}.",
+  "i_rolled_move": "Ho fatto {roll} - muovi {piece}.",
+  "emkay_won": "Tutte le mie pedine sono al traguardo - ho vinto! Bella partita a tutti.",
+  "winner": "Tutte e quattro al traguardo - {name} ha vinto! Complimenti!",
+  "help": "Di' colore, pedina e passi: verde 3 cinque avanti. Verde 1 fuori, con un sei. Passo, se non puoi muovere. Annulla, se una mossa era sbagliata. Rossa 2 a casa, se una pedina è stata mangiata sulla tavola. Chiedi a chi tocca, o dov'è verde 3.",
+  "undone": "L'ultima mossa è annullata.",
+  "nothing_to_undo": "Non c'è niente da annullare.",
+  "say_move": "Di' un colore, una pedina e di quanto, per esempio verde 3 cinque avanti.",
+  "not_playing": "Il {colour} non gioca.",
+  "which_piece": "Quale pedina {colour} - 1, 2, 3 o 4?",
+  "sent_home": "{piece} torna a casa.",
+  "how_far": "Di quanto avanza {piece} - cosa hai fatto?",
+  "die_is_six": "Un dado arriva solo a sei.",
+  "needs_six": "{piece} è a casa - le serve un sei per uscire.",
+  "moved": "{piece} avanza di {steps}."
+ },
+ "panel": {
+  "turn": "Turno",
+  "home": "a casa",
+  "goal": "traguardo",
+  "won": "Vincitore!",
+  "emkay_throws": "Emkay ha fatto"
+ },
+ "store": {
+  "name": "Ludo",
+  "description": "Ludo con la vostra tavola e i vostri dadi: dite ogni mossa (\"verde 3 cinque avanti\", \"rossa 1 fuori\"), ed Emkay tiene la tavola, le regole danesi - stelle, globi, mandare a casa - e a chi tocca, per nome. Emkay può anche giocare un colore. La tavola è sullo schermo. Di' \"gioca a ludo\".",
+  "examples": [
+   "gioca a ludo",
+   "papà è verde, mamma è rossa e tu sei blu",
+   "verde 3 cinque avanti",
+   "rossa 1 fuori",
+   "a chi tocca",
+   "dov'è verde 3",
+   "passo",
+   "annulla",
+   "mostra le regole"
+  ]
+ },
+ "cp": {
+  "title": "Ludo",
+  "game": "La partita",
+  "none": "Nessuna partita salvata – di' gioca per iniziarne una.",
+  "playing": "La partita è in corso.",
+  "play": "Gioca sul dispositivo",
+  "started": "Parte sul dispositivo.",
+  "reset": "Ricomincia",
+  "was_reset": "La partita salvata è stata eliminata.",
+  "confirm_reset": "Eliminare la partita salvata?",
+  "stop": "Ferma la partita",
+  "settings": "Impostazioni",
+  "pictures": "Mostra immagini",
+  "layout": "Orientamento dello schermo",
+  "layout_auto": "Come sta lo schermo",
+  "layout_portrait": "Verticale",
+  "layout_landscape": "Orizzontale",
+  "players": "Giocatori",
+  "turn": "A chi tocca"
+ },
+ "cp_order": {
+  "label": "Colori sulla tavola",
+  "hint": "In senso orario dall'angolo in alto a sinistra, come sulla vostra tavola."
+ }
+}

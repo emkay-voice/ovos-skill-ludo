@@ -1,0 +1,214 @@
+{
+ "lang": "sv",
+ "title": "Ludo",
+ "names": [
+  "ludo",
+  "fia",
+  "fiaspel",
+  "ludospelet"
+ ],
+ "colours": {
+  "green": [
+   "grön",
+   "gröna"
+  ],
+  "yellow": [
+   "gul",
+   "gula"
+  ],
+  "blue": [
+   "blå"
+  ],
+  "red": [
+   "röd",
+   "röda"
+  ]
+ },
+ "me": [
+  "du",
+  "dig",
+  "emkay"
+ ],
+ "filler": [
+  "är",
+  "spelar",
+  "har",
+  "tar",
+  "och",
+  "den",
+  "med",
+  "färg",
+  "så",
+  "okej"
+ ],
+ "same_as_last": [
+  "samma som förra gången",
+  "som förra gången",
+  "samma"
+ ],
+ "out": [
+  "ut",
+  "kommer ut",
+  "går ut"
+ ],
+ "home_cmd": [
+  "hem",
+  "blev utslagen",
+  "är utslagen",
+  "tillbaka hem"
+ ],
+ "pass": [
+  "vidare",
+  "passar",
+  "inget drag",
+  "jag kan inte flytta",
+  "ingen sexa",
+  "nästa",
+  "nästa spelare"
+ ],
+ "undo": [
+  "ångra",
+  "ta tillbaka",
+  "det var fel",
+  "fel drag"
+ ],
+ "where_q": [
+  "var är",
+  "var står"
+ ],
+ "turn_q": [
+  "vems tur",
+  "vem är nästa",
+  "vem ska"
+ ],
+ "players_q": [
+  "vem spelar vad",
+  "vem har vilken färg",
+  "vem spelar med",
+  "spelarna"
+ ],
+ "help": [
+  "hjälp",
+  "hur säger jag",
+  "vad ska jag säga"
+ ],
+ "quit": [
+  "sluta spela",
+  "avsluta spelet",
+  "jag vill sluta",
+  "pausa spelet",
+  "stoppa spelet"
+ ],
+ "restart": [
+  "börja om",
+  "från början",
+  "nytt spel"
+ ],
+ "rules_q": [
+  "visa reglerna",
+  "vad är reglerna",
+  "reglerna",
+  "regler"
+ ],
+ "rules_heading": "Regler",
+ "rules_page": [
+  "Spela på ert eget bräde med era egna tärningar; säg varje drag, så håller Emkay koll på brädet, reglerna och vems tur det är.",
+  "Säg ett drag som färg, pjäs och steg: grön 3 fem framåt. En sexa tar ut en pjäs: grön 1 ut.",
+  "En sexa ger ett slag till. Står alla pjäser hemma får man tre slag på sig att slå en sexa.",
+  "En stjärna skickar pjäsen vidare till nästa stjärna - den sista stjärnan rakt in i mål.",
+  "En jordglob är säker: landar du där på en annan färg går din egen pjäs hem - men på din egen startruta går deras hem.",
+  "Landar du på en ensam pjäs av en annan färg går den hem. Landar du på två av samma färg går din egen hem.",
+  "Målet måste träffas exakt; resten går baklänges. Först med alla fyra pjäser i mål vinner.",
+  "Emkay kan också spela en färg: den slår och säger sitt drag, och ni flyttar dess pjäs."
+ ],
+ "say": {
+  "intro": "Välkommen till Ludo! Ta fram brädet och tärningen.",
+  "welcome_back": "Välkommen tillbaka.",
+  "bye": "Spelet är sparat, med hela brädet. Säg spela ludo för att fortsätta.",
+  "emkay": "Emkay",
+  "you": "dig",
+  "list": "{items} och {last}",
+  "rules": "Spela på ert eget bräde med era egna tärningar och säg varje drag till mig - jag håller koll på brädet och reglerna, och säger vems tur det är.",
+  "setup_ask": "Vem spelar vilken färg? Säg till exempel: pappa är grön, mamma är röd, och du är blå. Jag spelar bara om jag får en färg.",
+  "setup_ask_again": "Förra gången var det {last}. Säg samma som förra gången, eller vem som spelar vilken färg.",
+  "setup_again": "Säg vem som spelar vilken färg, till exempel: pappa är grön och mamma är röd. Minst två färger.",
+  "plays": "{name} spelar {colour}.",
+  "plays_short": "{name} {colour}",
+  "go": "Slå tärningen och säg era drag, till exempel grön 3 fem framåt, eller grön 1 ut.",
+  "turn": "{name}, din tur med {colour}.",
+  "at_home": "{piece} står hemma.",
+  "in_goal": "{piece} är i mål.",
+  "in_lane": "{piece} är på väg upp längs sin egen bana, {left} från mål.",
+  "on_round": "{piece} har gått {steps} rutor, {left} från mål.",
+  "comes_out": "{piece} kommer ut.",
+  "star": "{piece} landar på en stjärna och hoppar vidare till nästa stjärna!",
+  "star_goal": "{piece} landar på den sista stjärnan och hoppar rakt in i mål!",
+  "goal": "{piece} är i mål!",
+  "globe": "{piece} står säkert på en jordglob.",
+  "knocks": "{piece} slår ut {other} - tyvärr, {name}!",
+  "bounced_home": "Aj - {piece} måste själv gå hem.",
+  "six_again": "En sexa - {name} slår igen!",
+  "i_rolled_nothing": "Jag slog {rolls} - inget drag.",
+  "i_rolled_out": "Jag slog {roll}! Sätt ut {piece}.",
+  "i_rolled_move": "Jag slog {roll} - flytta {piece}.",
+  "emkay_won": "Alla mina pjäser är i mål - jag vann! Bra spelat, allihop.",
+  "winner": "Alla fyra i mål - {name} har vunnit! Grattis!",
+  "help": "Säg färg, pjäs och steg: grön 3 fem framåt. Grön 1 ut, med en sexa. Vidare, om du inte kan flytta. Ångra, om ett drag var fel. Röd 2 hem, om en pjäs blev utslagen på brädet. Fråga vems tur det är, eller var grön 3 står.",
+  "undone": "Det sista draget är taget tillbaka.",
+  "nothing_to_undo": "Det finns inget att ta tillbaka.",
+  "say_move": "Säg en färg, en pjäs och hur långt, till exempel grön 3 fem framåt.",
+  "not_playing": "{colour} är inte med i spelet.",
+  "which_piece": "Vilken {colour} pjäs - 1, 2, 3 eller 4?",
+  "sent_home": "{piece} är satt hem.",
+  "how_far": "Hur långt går {piece} - vad slog du?",
+  "die_is_six": "En tärning går bara till sex.",
+  "needs_six": "{piece} står hemma - den behöver en sexa för att komma ut.",
+  "moved": "{piece} går {steps} framåt."
+ },
+ "panel": {
+  "turn": "Tur",
+  "home": "hemma",
+  "goal": "mål",
+  "won": "Vinnare!",
+  "emkay_throws": "Emkay slog"
+ },
+ "store": {
+  "name": "Ludo",
+  "description": "Ludo med ert eget bräde och tärningar: säg varje drag (\"grön 3 fem framåt\", \"röd 1 ut\"), så håller Emkay koll på brädet, de danska reglerna - stjärnor, jordglober, slå ut - och vems tur det är, med namn. Emkay kan också spela en färg själv. Brädet visas på skärmen. Säg \"spela ludo\".",
+  "examples": [
+   "spela ludo",
+   "pappa är grön, mamma är röd och du är blå",
+   "grön 3 fem framåt",
+   "röd 1 ut",
+   "vems tur är det",
+   "var står grön 3",
+   "vidare",
+   "ångra",
+   "visa reglerna"
+  ]
+ },
+ "cp": {
+  "title": "Ludo",
+  "game": "Spelet",
+  "none": "Inget sparat spel – säg spela för att starta ett.",
+  "playing": "Spelet pågår nu.",
+  "play": "Spela på enheten",
+  "started": "Det startar på enheten.",
+  "reset": "Börja om",
+  "was_reset": "Det sparade spelet är borta.",
+  "confirm_reset": "Släng det sparade spelet?",
+  "stop": "Stoppa spelet",
+  "settings": "Inställningar",
+  "pictures": "Visa bilder",
+  "layout": "Skärmens riktning",
+  "layout_auto": "Som skärmen står",
+  "layout_portrait": "Stående",
+  "layout_landscape": "Liggande",
+  "players": "Spelare",
+  "turn": "Vems tur"
+ },
+ "cp_order": {
+  "label": "Färger på brädet",
+  "hint": "Medurs från övre vänstra hörnet, som på ert eget bräde."
+ }
+}

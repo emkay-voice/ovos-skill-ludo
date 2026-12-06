@@ -1,0 +1,29 @@
+{
+  "skill_id": "ovos-skill-ludo.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-ludo",
+  "package_name": "ovos-skill-ludo",
+  "pip_spec": "ovos-skill-ludo",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Ludo",
+  "description": "Ludo mit eurem eigenen Brett und Würfeln: sagt jeden Zug (\"grün 3 fünf vor\", \"rot 1 raus\"), und Emkay behält das Brett, die dänischen Regeln - Sterne, Globen, Rauswerfen - und wer dran ist im Blick, mit Namen. Emkay kann auch selbst eine Farbe spielen. Das Brett ist auf dem Bildschirm. Sag \"spiele Ludo\".",
+  "examples": [
+    "spiele Ludo",
+    "Papa ist grün, Mama ist rot und du bist blau",
+    "grün 3 fünf vor",
+    "rot 1 raus",
+    "wer ist dran",
+    "wo steht grün 3",
+    "weiter",
+    "rückgängig",
+    "zeig die Regeln"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "family",
+    "dice"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-ludo/main/icon.png"
+}

@@ -1,0 +1,29 @@
+{
+  "skill_id": "ovos-skill-ludo.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-ludo",
+  "package_name": "ovos-skill-ludo",
+  "pip_spec": "ovos-skill-ludo",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Ludo",
+  "description": "Ludo con la vostra tavola e i vostri dadi: dite ogni mossa (\"verde 3 cinque avanti\", \"rossa 1 fuori\"), ed Emkay tiene la tavola, le regole danesi - stelle, globi, mandare a casa - e a chi tocca, per nome. Emkay può anche giocare un colore. La tavola è sullo schermo. Di' \"gioca a ludo\".",
+  "examples": [
+    "gioca a ludo",
+    "papà è verde, mamma è rossa e tu sei blu",
+    "verde 3 cinque avanti",
+    "rossa 1 fuori",
+    "a chi tocca",
+    "dov'è verde 3",
+    "passo",
+    "annulla",
+    "mostra le regole"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "family",
+    "dice"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-ludo/main/icon.png"
+}

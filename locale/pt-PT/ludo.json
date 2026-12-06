@@ -1,0 +1,215 @@
+{
+ "lang": "pt",
+ "title": "Ludo",
+ "names": [
+  "ludo",
+  "o ludo",
+  "jogo do ludo"
+ ],
+ "colours": {
+  "green": [
+   "verde",
+   "verdes"
+  ],
+  "yellow": [
+   "amarelo",
+   "amarela"
+  ],
+  "blue": [
+   "azul",
+   "azuis"
+  ],
+  "red": [
+   "vermelho",
+   "vermelha"
+  ]
+ },
+ "me": [
+  "tu",
+  "emkay"
+ ],
+ "filler": [
+  "é",
+  "és",
+  "sou",
+  "joga",
+  "jogo",
+  "tem",
+  "fica com",
+  "e",
+  "o",
+  "a",
+  "com",
+  "cor",
+  "então",
+  "ok"
+ ],
+ "same_as_last": [
+  "como da última vez",
+  "igual à última vez",
+  "o mesmo"
+ ],
+ "out": [
+  "sai",
+  "para fora",
+  "sair"
+ ],
+ "home_cmd": [
+  "para casa",
+  "foi comida",
+  "volta para casa"
+ ],
+ "pass": [
+  "passo",
+  "próximo",
+  "sem jogada",
+  "não posso mover",
+  "não tirei seis",
+  "próximo jogador"
+ ],
+ "undo": [
+  "desfazer",
+  "volta atrás",
+  "isso estava errado",
+  "jogada errada"
+ ],
+ "where_q": [
+  "onde está",
+  "onde estão"
+ ],
+ "turn_q": [
+  "de quem é a vez",
+  "quem é o próximo",
+  "quem joga agora"
+ ],
+ "players_q": [
+  "quem joga o quê",
+  "quem tem qual cor",
+  "quem está jogando",
+  "os jogadores"
+ ],
+ "help": [
+  "ajuda",
+  "como eu digo",
+  "o que eu digo"
+ ],
+ "quit": [
+  "parar de jogar",
+  "sair do jogo",
+  "quero parar",
+  "pausar o jogo",
+  "pare o jogo"
+ ],
+ "restart": [
+  "começar de novo",
+  "do começo",
+  "novo jogo"
+ ],
+ "rules_q": [
+  "mostra as regras",
+  "quais são as regras",
+  "as regras",
+  "regras"
+ ],
+ "rules_heading": "Regras",
+ "rules_page": [
+  "Joguem no vosso próprio tabuleiro com os vossos dados; digam cada jogada, e a Emkay trata do tabuleiro, das regras e de quem é a vez.",
+  "Diz uma jogada como cor, peça e casas: verde 3 cinco para a frente. Um seis tira uma peça: verde 1 sai.",
+  "Um seis dá outra jogada. Com todas as peças em casa, há três tentativas para tirar um seis.",
+  "Uma estrela manda a peça para a estrela seguinte - a última estrela diretamente para a meta.",
+  "Um globo é seguro: se caíres ali sobre outra cor, a tua peça volta para casa - mas na tua própria casa de partida, volta a dela.",
+  "Cair sobre uma única peça de outra cor manda-a para casa. Cair sobre duas da mesma cor manda a tua para casa.",
+  "A meta tem de ser atingida exatamente; o que sobra recua. Ganha quem primeiro levar as quatro peças à meta.",
+  "A Emkay também pode jogar uma cor: lança o dado, diz a jogada, e vocês movem a peça dela."
+ ],
+ "say": {
+  "intro": "Bem-vindos ao Ludo! Peguem o tabuleiro e o dado.",
+  "welcome_back": "Bem-vindos de volta.",
+  "bye": "O jogo está guardado, com o tabuleiro todo. Diz jogar ludo para continuar.",
+  "emkay": "Emkay",
+  "you": "tu",
+  "list": "{items} e {last}",
+  "rules": "Joguem no vosso próprio tabuleiro com os vossos dados e digam-me cada jogada - eu trato do tabuleiro e das regras, e digo de quem é a vez.",
+  "setup_ask": "Quem joga com que cor? Digam por exemplo: o pai é verde, a mãe é vermelho, e tu és azul. Eu só jogo se me derem uma cor.",
+  "setup_ask_again": "Da última vez foi {last}. Digam como da última vez, ou quem joga com que cor.",
+  "setup_again": "Digam quem joga com que cor, por exemplo: o pai é verde e a mãe é vermelho. Pelo menos duas cores.",
+  "plays": "{name} joga com {colour}.",
+  "plays_short": "{name} {colour}",
+  "go": "Lancem o dado e digam as vossas jogadas, por exemplo verde 3 cinco para a frente, ou verde 1 sai.",
+  "turn": "{name}, é a tua vez com {colour}.",
+  "at_home": "{piece} está em casa.",
+  "in_goal": "{piece} está na meta.",
+  "in_lane": "{piece} está a subir pelo seu corredor, a {left} da meta.",
+  "on_round": "{piece} andou {steps} casas, a {left} da meta.",
+  "comes_out": "{piece} sai.",
+  "star": "{piece} cai numa estrela e pula para a próxima estrela!",
+  "star_goal": "{piece} cai na última estrela e salta diretamente para a meta!",
+  "goal": "{piece} está na meta!",
+  "globe": "{piece} está segura num globo.",
+  "knocks": "{piece} manda {other} para casa - que pena, {name}!",
+  "bounced_home": "Ai - {piece} tem que voltar para casa.",
+  "six_again": "Um seis - {name} joga de novo!",
+  "i_rolled_nothing": "Tirei {rolls} - sem jogada.",
+  "i_rolled_out": "Tirei {roll}! Põe {piece} cá fora.",
+  "i_rolled_move": "Tirei {roll} - move {piece}.",
+  "emkay_won": "Todas as minhas peças estão na meta - ganhei! Bom jogo, pessoal.",
+  "winner": "As quatro na meta - {name} ganhou! Parabéns!",
+  "help": "Diz cor, peça e casas: verde 3 cinco para a frente. Verde 1 sai, com um seis. Passo, se não puderes mover. Desfazer, se uma jogada estava errada. Vermelho 2 para casa, se uma peça foi comida no tabuleiro. Pergunta de quem é a vez, ou onde está verde 3.",
+  "undone": "A última jogada foi desfeita.",
+  "nothing_to_undo": "Não há nada para desfazer.",
+  "say_move": "Diz uma cor, uma peça e quanto, por exemplo verde 3 cinco para a frente.",
+  "not_playing": "{colour} não está jogando.",
+  "which_piece": "Qual peça {colour} - 1, 2, 3 ou 4?",
+  "sent_home": "{piece} voltou para casa.",
+  "how_far": "Quanto anda {piece} - quanto tiraste?",
+  "die_is_six": "Um dado só vai até seis.",
+  "needs_six": "{piece} está em casa - precisa de um seis para sair.",
+  "moved": "{piece} anda {steps}."
+ },
+ "panel": {
+  "turn": "Vez",
+  "home": "em casa",
+  "goal": "meta",
+  "won": "Vencedor!",
+  "emkay_throws": "Emkay tirou"
+ },
+ "store": {
+  "name": "Ludo",
+  "description": "Ludo com o vosso próprio tabuleiro e dados: digam cada jogada (\"verde 3 cinco para a frente\", \"vermelho 1 sai\"), e a Emkay trata do tabuleiro, das regras dinamarquesas - estrelas, globos, mandar para casa - e de quem é a vez, pelo nome. A Emkay também pode jogar uma cor. O tabuleiro aparece no ecrã. Diz \"jogar ludo\".",
+  "examples": [
+   "jogar ludo",
+   "o pai é verde, a mãe é vermelho e tu és azul",
+   "verde 3 cinco para a frente",
+   "vermelho 1 sai",
+   "de quem é a vez",
+   "onde está verde 3",
+   "passo",
+   "desfazer",
+   "mostra as regras"
+  ]
+ },
+ "cp": {
+  "title": "Ludo",
+  "game": "O jogo",
+  "none": "Nenhum jogo guardado – diz jogar para começar um.",
+  "playing": "O jogo está em andamento.",
+  "play": "Jogar no dispositivo",
+  "started": "Começa no dispositivo.",
+  "reset": "Começar de novo",
+  "was_reset": "O jogo guardado foi apagado.",
+  "confirm_reset": "Apagar o jogo guardado?",
+  "stop": "Parar o jogo",
+  "settings": "Definições",
+  "pictures": "Mostrar imagens",
+  "layout": "Orientação do ecrã",
+  "layout_auto": "Como o ecrã está",
+  "layout_portrait": "Retrato",
+  "layout_landscape": "Paisagem",
+  "players": "Jogadores",
+  "turn": "De quem é a vez"
+ },
+ "cp_order": {
+  "label": "Cores no tabuleiro",
+  "hint": "No sentido dos ponteiros do relógio a partir do canto superior esquerdo, como no vosso tabuleiro."
+ }
+}

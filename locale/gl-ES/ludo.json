@@ -1,0 +1,216 @@
+{
+ "lang": "gl",
+ "title": "Parchís",
+ "names": [
+  "parchís",
+  "parchis",
+  "ludo",
+  "o parchís"
+ ],
+ "colours": {
+  "green": [
+   "verde",
+   "verdes"
+  ],
+  "yellow": [
+   "amarelo",
+   "amarela"
+  ],
+  "blue": [
+   "azul",
+   "azuis"
+  ],
+  "red": [
+   "vermello",
+   "vermella"
+  ]
+ },
+ "me": [
+  "ti",
+  "emkay"
+ ],
+ "filler": [
+  "é",
+  "son",
+  "es",
+  "xoga",
+  "xogo",
+  "ten",
+  "colle",
+  "e",
+  "o",
+  "a",
+  "con",
+  "cor",
+  "entón",
+  "vale"
+ ],
+ "same_as_last": [
+  "como a última vez",
+  "igual que a última vez",
+  "o mesmo"
+ ],
+ "out": [
+  "sae",
+  "fóra",
+  "saca"
+ ],
+ "home_cmd": [
+  "á casa",
+  "comérona",
+  "volve á casa"
+ ],
+ "pass": [
+  "paso",
+  "seguinte",
+  "non hai xogada",
+  "non podo mover",
+  "non saquei seis",
+  "seguinte xogador"
+ ],
+ "undo": [
+  "desfacer",
+  "retírao",
+  "iso estaba mal",
+  "xogada equivocada"
+ ],
+ "where_q": [
+  "onde está",
+  "onde están"
+ ],
+ "turn_q": [
+  "a quen lle toca",
+  "quen é o seguinte",
+  "quen vai"
+ ],
+ "players_q": [
+  "quen xoga que",
+  "quen ten que cor",
+  "quen xoga",
+  "os xogadores"
+ ],
+ "help": [
+  "axuda",
+  "como o digo",
+  "que teño que dicir"
+ ],
+ "quit": [
+  "deixa de xogar",
+  "sae do xogo",
+  "quero parar",
+  "pausa o xogo",
+  "para o xogo"
+ ],
+ "restart": [
+  "comeza de novo",
+  "desde o principio",
+  "xogo novo"
+ ],
+ "rules_q": [
+  "amosa as regras",
+  "cales son as regras",
+  "as regras",
+  "regras"
+ ],
+ "rules_heading": "Regras",
+ "rules_page": [
+  "Xogade no voso propio taboleiro cos vosos dados; dicide cada xogada, e Emkay leva o taboleiro, as regras e a quen lle toca.",
+  "Di unha xogada como cor, ficha e casas: verde 3 cinco adiante. Un seis saca unha ficha: verde 1 sae.",
+  "Un seis dá outra tirada. Coas fichas todas na casa hai tres tiradas para sacar un seis.",
+  "Unha estrela leva a ficha á seguinte estrela - a última estrela directamente á meta.",
+  "Un globo é seguro: se caes alí sobre outra cor, a túa ficha volve á casa - pero na túa propia casa de saída, volve a súa.",
+  "Caer sobre unha soa ficha doutra cor mándaa á casa. Caer sobre dúas dunha mesma cor manda a túa.",
+  "A meta hai que alcanzala exacta; o que sobra retrocede. Gaña o primeiro coas catro fichas na meta.",
+  "Emkay tamén pode xogar unha cor: tira, di a súa xogada, e vós movedes a súa ficha."
+ ],
+ "say": {
+  "intro": "Benvidos ao parchís! Sacade o taboleiro e o dado.",
+  "welcome_back": "Benvidos de novo.",
+  "bye": "A partida está gardada, co taboleiro enteiro. Di xoga ao parchís para continuar.",
+  "emkay": "Emkay",
+  "you": "ti",
+  "list": "{items} e {last}",
+  "rules": "Xogade no voso propio taboleiro cos vosos dados e dicídeme cada xogada - eu levo o taboleiro e as regras, e digo a quen lle toca.",
+  "setup_ask": "Quen xoga con que cor? Dicide por exemplo: papá é verde, mamá é vermello, e ti es azul. Só xogo se me toca unha cor.",
+  "setup_ask_again": "A última vez foi {last}. Dicide como a última vez, ou quen xoga con que cor.",
+  "setup_again": "Dicide quen xoga con que cor, por exemplo: papá é verde e mamá é vermello. Polo menos dúas cores.",
+  "plays": "{name} xoga co {colour}.",
+  "plays_short": "{name} {colour}",
+  "go": "Tirade o dado e dicide as vosas xogadas, por exemplo verde 3 cinco adiante, ou verde 1 sae.",
+  "turn": "{name}, tócache co {colour}.",
+  "at_home": "{piece} está na casa.",
+  "in_goal": "{piece} está na meta.",
+  "in_lane": "{piece} sobe polo seu corredor, a {left} da meta.",
+  "on_round": "{piece} avanzou {steps} casas, a {left} da meta.",
+  "comes_out": "{piece} sae.",
+  "star": "{piece} cae nunha estrela e salta á seguinte estrela!",
+  "star_goal": "{piece} cae na última estrela e salta directamente á meta!",
+  "goal": "{piece} está na meta!",
+  "globe": "{piece} está a salvo nun globo.",
+  "knocks": "{piece} manda {other} á casa - síntoo, {name}!",
+  "bounced_home": "Ai - {piece} ten que volver á casa.",
+  "six_again": "Un seis - {name} volve tirar!",
+  "i_rolled_nothing": "Saquei {rolls} - non hai xogada.",
+  "i_rolled_out": "Saquei {roll}! Saca {piece}.",
+  "i_rolled_move": "Saquei {roll} - move {piece}.",
+  "emkay_won": "Todas as miñas fichas están na meta - gañei! Boa partida a todos.",
+  "winner": "As catro na meta - {name} gañou! Parabéns!",
+  "help": "Di cor, ficha e casas: verde 3 cinco adiante. Verde 1 sae, cun seis. Paso, se non podes mover. Desfacer, se unha xogada estaba mal. Vermello 2 á casa, se unha ficha foi comida no taboleiro. Pregunta a quen lle toca, ou onde está verde 3.",
+  "undone": "A última xogada desfíxose.",
+  "nothing_to_undo": "Non hai nada que desfacer.",
+  "say_move": "Di unha cor, unha ficha e canto, por exemplo verde 3 cinco adiante.",
+  "not_playing": "O {colour} non xoga.",
+  "which_piece": "Que ficha {colour} - 1, 2, 3 ou 4?",
+  "sent_home": "{piece} volve á casa.",
+  "how_far": "Canto avanza {piece} - que sacaches?",
+  "die_is_six": "Un dado só chega a seis.",
+  "needs_six": "{piece} está na casa - precisa un seis para saír.",
+  "moved": "{piece} avanza {steps}."
+ },
+ "panel": {
+  "turn": "Quenda",
+  "home": "na casa",
+  "goal": "meta",
+  "won": "Gañador!",
+  "emkay_throws": "Emkay sacou"
+ },
+ "store": {
+  "name": "Parchís",
+  "description": "Parchís co voso propio taboleiro e dados: dicide cada xogada (\"verde 3 cinco adiante\", \"vermello 1 sae\"), e Emkay leva o taboleiro, as regras danesas - estrelas, globos, mandar á casa - e a quen lle toca, polo nome. Emkay tamén pode xogar unha cor. O taboleiro vese na pantalla. Di \"xoga ao parchís\".",
+  "examples": [
+   "xoga ao parchís",
+   "papá é verde, mamá é vermello e ti es azul",
+   "verde 3 cinco adiante",
+   "vermello 1 sae",
+   "a quen lle toca",
+   "onde está verde 3",
+   "paso",
+   "desfacer",
+   "amosa as regras"
+  ]
+ },
+ "cp": {
+  "title": "Parchís",
+  "game": "A partida",
+  "none": "Non hai partida gardada – di xoga para comezar unha.",
+  "playing": "A partida está en curso.",
+  "play": "Xogar no dispositivo",
+  "started": "Comeza no dispositivo.",
+  "reset": "Comezar de novo",
+  "was_reset": "A partida gardada borrouse.",
+  "confirm_reset": "Borrar a partida gardada?",
+  "stop": "Parar a partida",
+  "settings": "Axustes",
+  "pictures": "Amosar imaxes",
+  "layout": "Orientación da pantalla",
+  "layout_auto": "Segundo a pantalla",
+  "layout_portrait": "Vertical",
+  "layout_landscape": "Horizontal",
+  "players": "Xogadores",
+  "turn": "A quen lle toca"
+ },
+ "cp_order": {
+  "label": "Cores no taboleiro",
+  "hint": "No sentido das agullas do reloxo desde arriba á esquerda, como no voso taboleiro."
+ }
+}
