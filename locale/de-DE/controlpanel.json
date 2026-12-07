@@ -26,5 +26,7 @@
  "ludo.order_2": "grün → blau → gelb → rot",
  "ludo.order_3": "grün → blau → rot → gelb",
  "ludo.order_4": "grün → rot → gelb → blau",
- "ludo.order_5": "grün → rot → blau → gelb"
+ "ludo.order_5": "grün → rot → blau → gelb",
+ "ludo.answer_seconds": "Bedenkzeit (Sekunden)",
+ "ludo.answer_seconds.hint": "Wie lange still auf eine Antwort gewartet wird – ohne Aktivierungswort zugehört – vor einer freundlichen Erinnerung."
 }

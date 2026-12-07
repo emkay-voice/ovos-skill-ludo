@@ -26,5 +26,7 @@
  "ludo.order_2": "grön → blå → gul → röd",
  "ludo.order_3": "grön → blå → röd → gul",
  "ludo.order_4": "grön → röd → gul → blå",
- "ludo.order_5": "grön → röd → blå → gul"
+ "ludo.order_5": "grön → röd → blå → gul",
+ "ludo.answer_seconds": "Betänketid (sekunder)",
+ "ludo.answer_seconds.hint": "Hur länge den väntar tyst på ett svar – och lyssnar utan väckningsord – innan en vänlig påminnelse."
 }

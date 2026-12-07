@@ -26,5 +26,7 @@
  "ludo.order_2": "groen → blauw → geel → rood",
  "ludo.order_3": "groen → blauw → rood → geel",
  "ludo.order_4": "groen → rood → geel → blauw",
- "ludo.order_5": "groen → rood → blauw → geel"
+ "ludo.order_5": "groen → rood → blauw → geel",
+ "ludo.answer_seconds": "Bedenktijd (seconden)",
+ "ludo.answer_seconds.hint": "Hoe lang er stil op een antwoord wordt gewacht – luisterend zonder activeringswoord – voor een vriendelijke herinnering."
 }

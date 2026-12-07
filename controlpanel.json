@@ -126,6 +126,16 @@
        "label": "ludo.order_5"
       }
      ]
+    },
+    {
+     "name": "answer_seconds",
+     "label": "ludo.answer_seconds",
+     "hint": "ludo.answer_seconds.hint",
+     "type": "number",
+     "default": 60,
+     "min": 10,
+     "max": 300,
+     "step": 10
     }
    ]
   }
