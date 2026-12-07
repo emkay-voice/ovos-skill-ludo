@@ -26,5 +26,7 @@
  "ludo.order_2": "green → blue → yellow → red",
  "ludo.order_3": "green → blue → red → yellow",
  "ludo.order_4": "green → red → yellow → blue",
- "ludo.order_5": "green → red → blue → yellow"
+ "ludo.order_5": "green → red → blue → yellow",
+ "ludo.answer_seconds": "Time to think (seconds)",
+ "ludo.answer_seconds.hint": "How long it waits quietly for an answer – listening without the wake word – before a kind reminder."
 }

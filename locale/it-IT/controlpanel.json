@@ -26,5 +26,7 @@
  "ludo.order_2": "verde → blu → giallo → rosso",
  "ludo.order_3": "verde → blu → rosso → giallo",
  "ludo.order_4": "verde → rosso → giallo → blu",
- "ludo.order_5": "verde → rosso → blu → giallo"
+ "ludo.order_5": "verde → rosso → blu → giallo",
+ "ludo.answer_seconds": "Tempo per pensare (secondi)",
+ "ludo.answer_seconds.hint": "Quanto aspetta in silenzio una risposta – ascoltando senza parola di attivazione – prima di un gentile promemoria."
 }

@@ -26,5 +26,7 @@
  "ludo.order_2": "verd → blau → groc → vermell",
  "ludo.order_3": "verd → blau → vermell → groc",
  "ludo.order_4": "verd → vermell → groc → blau",
- "ludo.order_5": "verd → vermell → blau → groc"
+ "ludo.order_5": "verd → vermell → blau → groc",
+ "ludo.answer_seconds": "Temps per pensar (segons)",
+ "ludo.answer_seconds.hint": "Quant de temps espera en silenci una resposta – escoltant sense paraula d'activació – abans d'un recordatori amable."
 }

@@ -26,5 +26,7 @@
  "ludo.order_2": "berdea → urdina → horia → gorria",
  "ludo.order_3": "berdea → urdina → gorria → horia",
  "ludo.order_4": "berdea → gorria → horia → urdina",
- "ludo.order_5": "berdea → gorria → urdina → horia"
+ "ludo.order_5": "berdea → gorria → urdina → horia",
+ "ludo.answer_seconds": "Pentsatzeko denbora (segundoak)",
+ "ludo.answer_seconds.hint": "Zenbat denbora itxaroten duen isilik erantzun baten zain – esnatze-hitzik gabe entzuten – oroigarri atsegin baten aurretik."
 }
