@@ -1,4 +1,4 @@
-# <img src='icon.png' card_color='#7C2D12' width='50' height='50' style='vertical-align:bottom'/> Ludo
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-ludo/main/icon.png' card_color='#7C2D12' width='50' height='50' style='vertical-align:bottom'/> Ludo
 
 **Ludo with your own board.** Get out the board and the dice, and play as you always do – but say
 every move: *"green 3 five forward"*, *"red 1 out"*. Emkay keeps the board, the Danish rules –
@@ -7,7 +7,7 @@ Give it a colour and it plays too: it throws, says its move, and somebody moves 
 small family that is two at the table is suddenly three. The board is on the screen. Made for
 [Emkay](https://emkay.ai), works on any OpenVoiceOS.
 
-<img src='screenshot.png' alt='Ludo on a lying screen' height='300'/> <img src='screenshot-portrait.png' alt='Ludo on a standing screen' height='300'/>
+<img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-ludo/main/screenshot.png' alt='Ludo on a lying screen' height='300'/> <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-ludo/main/screenshot-portrait.png' alt='Ludo on a standing screen' height='300'/>
 
 ## Examples
 
